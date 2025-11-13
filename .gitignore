@@ -1,0 +1,52 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OneDrive artefacts
+*.lnk
+
+# Power BI files
+*.pbix.backup
+*.pbit
+*.tmp
+*.bak
+
+# Logs
+*.log
+
+# Model files (if you do not want them in GitHub)
+# Uncomment if you prefer to keep only notebooks and docs public
+# models/
+
+# Large CSVs generated inside anonymised folder (optional)
+# Uncomment if you want to keep the repo lightweight
+# data/anonymised/
+
+# Raw data
+# It is usually safer not to upload raw data at all
+# Uncomment to exclude it
+# data/raw/
+
+# Reports and intermediate files (optional)
+# reports/

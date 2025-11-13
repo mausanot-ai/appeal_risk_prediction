@@ -1,0 +1,1001 @@
+case_id,court_outcome,court_suburb,charge,case_size,case_weighting,case_complexity,is_special_interest,is_guilty,is_anti_corruption,is_domestic_violence,has_victim_death,no_of_victims,is_victimless,no_of_subjects,has_multiple_accused,no_of_witnesses,first_nation_subjects,has_first_nation_subjects,case_count,is_case_appealed
+118288,Plea guilty all counts,CAMPBELLTOWN,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False
+109607,Verdict NG all counts,SYDNEY,ROB,L ,1,1,False,False,False,False,False,1,False,1,False,3,0,False,1,False
+104320,NFPall outstandg chgs in matter,PENRITH,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False
+127421,Plea guilty some counts only,SYDNEY,DRU,S ,2,3,False,True,False,False,False,0,True,2,True,3,0,False,1,False
+114902,Verd.guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,2,True,12,0,False,1,True
+113417,Verd.guilty all counts - Judge alone,SYDNEY,ZZZ,S ,1,1,False,True,False,False,True,3,False,2,True,17,0,False,1,False
+114186,Verdict NG all counts,SYDNEY,SEX,VL,1,1,False,False,False,True,False,1,False,1,False,23,0,False,1,False
+129333,Plea guilty some counts only,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+124286,Plea guilty all counts,ALBURY,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+119235,Plea guilty all counts,PARRAMATTA,CSA,M ,1,1,False,True,False,False,False,2,False,1,False,12,0,False,1,False
+107886,Verd.guilty all counts,SYDNEY,SEX,L ,1,1,False,True,False,False,False,2,False,1,False,7,0,False,1,True
+123195,Verd.guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+101891,Remitted to Local Court,PENRITH,CUL,L ,1,1,False,False,False,False,True,1,False,1,False,12,0,False,1,False
+120912,Verdict NG all counts,LISMORE,ASS,M ,1,1,False,True,False,True,False,4,False,1,False,11,1,True,1,False
+103128,Plea guilty all counts,LISMORE,ASS,S ,1,1,False,True,False,False,False,0,True,2,True,6,0,False,1,False
+128165,NFP all oustanding charges in matter,GOSFORD,ZZZ,S ,1,1,False,False,False,False,False,0,True,1,False,7,0,False,1,False
+118762,Plea guilty some counts only,Dubbo,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,15,1,True,1,False
+103085,Plea guilty all counts,ALBURY,DRU,S ,2,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+112082,Plea guilty some counts only,PENRITH,ASS,S ,0,1,False,True,False,True,False,1,False,1,False,7,1,True,1,False
+122342,Sentenced(see result note),SYDNEY,THE,M ,1,1,False,True,False,False,False,0,True,1,False,12,0,False,1,False
+117764,Verd.guilty all counts,Newcastle,HOM,L ,1,1,False,True,False,False,True,6,False,1,False,18,0,False,1,True
+108883,Verd. guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,True,False,1,False,1,False,9,0,False,1,True
+120783,Sentenced(see result note),SYDNEY,THE,S ,1,1,True,True,False,False,False,1,False,1,False,4,0,False,1,False
+112008,Plea guilty all counts,SYDNEY,FRA,L ,3,1,True,True,False,False,False,9,False,1,False,52,0,False,1,True
+101617,Verdict NG all counts,GOSFORD,ASS,S ,1,1,False,False,False,False,False,1,False,1,False,14,0,False,1,False
+105083,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+117199,Plea guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+125008,Verd.guilty all counts,SYDNEY,ASS,L ,1,2,False,True,False,True,False,2,False,1,False,7,1,True,1,False
+128851,Verd.guilty all counts - Judge alone,SYDNEY,CSA,L ,2,2,False,True,False,True,False,1,False,1,False,9,0,False,1,False
+100621,NFPall outstandg chgs in matter,ORANGE,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,4,0,False,1,False
+108229,Plea guilty all counts,BEGA,ZZZ,S ,1,1,False,True,False,False,False,1,False,1,False,8,1,True,1,False
+101436,NFPall outstandg chgs in matter,GRIFFITH,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,0,1,True,1,False
+127579,Verdict NG all counts,NEWCASTLE,ASS,L ,1,2,False,True,False,False,False,1,False,1,False,12,0,False,1,False
+106052,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,0,True,2,True,14,0,False,1,False
+103458,Plea guilty all counts,PENRITH,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,False
+112787,Verdict NG all counts,PORT MACQUARIE,ROB,S ,1,1,False,False,False,True,False,1,False,1,False,6,0,False,1,False
+109536,Plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,True
+125273,Plea guilty all counts,GOSFORD,THE,S ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False
+102216,NFPall outstandg chgs in matter,SYDNEY,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,0,0,False,1,False
+100053,Sentenced(see result note),SYDNEY,FRA,M ,1,1,False,True,False,False,False,0,True,1,False,18,0,False,1,False
+128592,Plea guilty some counts only,SYDNEY,THE,S ,1,2,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+118614,Verd. guilty some counts only,Sydney,ASS,S ,2,4,False,True,False,False,True,5,False,6,True,47,0,False,1,False
+121800,Verd.guilty all counts - Judge alone,SYDNEY,ZZZ,M ,1,2,False,True,False,False,False,0,True,2,True,9,0,False,1,False
+113838,Plea guilty some counts only,GOULBURN,THE,S ,1,1,False,True,False,False,False,0,True,1,False,16,0,False,1,False
+130470,Verdict NG all counts,PARRAMATTA,SEX,L ,1,2,False,False,False,True,False,3,False,1,False,6,0,False,1,False
+120798,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+129732,"Verdict Not Guilty, Judge Alone",PORT MACQUARIE,DAM,L ,1,2,False,False,False,False,False,0,True,1,False,11,0,False,1,False
+107213,Verd.guilty all counts,SYDNEY,DRU,L ,0,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+118328,Sentenced(see result note),Dubbo,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False
+102588,Verd. guilty some counts only,PENRITH,CSA,L ,0,1,False,True,False,False,False,1,False,1,False,8,1,True,1,False
+105583,Verdict NG directed all counts,Sydney,ZZZ,L ,2,1,False,False,False,False,False,0,True,1,False,17,0,False,1,False
+121113,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False
+105102,Remitted to Local Court,PARRAMATTA,ZZZ,S ,1,1,False,False,False,False,False,0,True,2,True,6,0,False,1,False
+100529,Verdict NG all counts,TAREE,CSA,M ,1,1,False,False,False,False,False,1,False,1,False,4,1,True,1,False
+130314,Verd.guilty all counts,CAMPBELLTOWN,CSA,S ,2,3,False,True,False,False,False,2,False,1,False,5,0,False,1,False
+105075,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+129823,"Vacated, no further proceedings directed",Dubbo,THE,S ,1,2,False,False,False,False,False,2,False,1,False,3,1,True,1,False
+118229,Plea guilty all counts,NEWCASTLE,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,55,0,False,1,False
+112669,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,False
+103086,Plea guilty all counts,PENRITH,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,6,1,True,1,False
+125289,Plea guilty all counts,SYDNEY,ASS,L ,1,2,False,True,False,True,False,1,False,2,True,13,0,False,1,False
+106443,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,True
+104795,Plea guilty all counts,WOLLONGONG,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+105669,Verdict NG all counts,NEWCASTLE,ASS,S ,1,1,False,False,False,False,False,1,False,1,False,20,0,False,1,False
+130298,Plea guilty all counts,SYDNEY,DRU,S ,2,2,False,True,False,False,False,0,True,2,True,6,0,False,1,False
+128083,Plea guilty all counts,LISMORE,CSA,M ,2,3,False,True,False,True,False,2,False,1,False,6,0,False,1,False
+112802,Verd.guilty all counts,PARRAMATTA,CSA,L ,1,1,False,True,False,False,False,3,False,1,False,11,1,True,1,True
+128454,Verd. guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+112097,Plea guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False
+122977,Verdict NG directed all counts,Sydney,HOM,VL,1,3,False,True,False,False,True,1,False,2,True,31,2,True,1,False
+128900,Verdict NG all counts,SYDNEY,CSA,L ,2,2,False,False,False,False,False,1,False,1,False,11,0,False,1,False
+119084,Plea guilty some counts only,SYDNEY,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False
+125864,Verdict NG - mental illness,SYDNEY,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,10,0,False,1,False
+131545,Verdict NG all counts,COFFS HARBOUR,ROB,L ,0,3,False,False,False,False,False,1,False,2,True,0,2,True,1,False
+111428,Plea guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,True
+107832,Plea guilty all counts,COFFS HARBOUR,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False
+108057,Subject deceased,LISMORE,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,4,1,True,1,False
+120630,Verd.guilty all counts,Sydney,HOM,L ,4,1,True,True,False,False,True,3,False,2,True,98,1,True,1,False
+115974,Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,1,False,1,False,7,0,False,1,False
+113894,Verd.guilty all counts - Judge alone,PARRAMATTA,CSA,L ,2,1,False,True,False,False,False,2,False,1,False,3,0,False,1,True
+115870,Plea guilty all counts,GOSFORD,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,10,1,True,1,False
+110151,Verd. guilty some counts only,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True
+119210,Verd.guilty all counts,PARRAMATTA,SEX,L ,1,1,False,True,False,True,False,1,False,1,False,8,0,False,1,False
+114389,NFP all oustanding charges in matter,Sydney,HOM,L ,0,1,False,False,False,False,True,0,True,2,True,52,1,True,1,False
+128427,No Further Proceedings Directed,PORT MACQUARIE,CSA,S ,0,2,False,False,False,True,False,1,False,1,False,3,1,True,1,False
+120645,Plea guilty all counts,SYDNEY,THE,L ,1,1,False,True,False,False,False,1,False,2,True,1,1,True,1,True
+130229,Verd. guilty some counts only,SYDNEY,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,5,1,True,1,False
+124701,Verd.guilty all counts,CAMPBELLTOWN,THE,L ,1,2,False,True,False,False,False,3,False,1,False,43,1,True,1,False
+117290,Sentenced(see result note),WAGGA WAGGA,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,0,1,True,1,False
+113752,Verdict NG all counts,SYDNEY,ROB,L ,1,1,False,False,False,False,False,1,False,2,True,11,1,True,1,False
+111188,Plea guilty all counts,PARRAMATTA,ZZZ,M ,1,1,False,True,False,False,False,2,False,3,True,25,0,False,1,False
+130740,Plea guilty some counts only,TAMWORTH,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False
+127325,Verd. guilty some counts only,NEWCASTLE,CSA,L ,1,2,False,True,False,False,False,3,False,1,False,23,0,False,1,True
+122106,Plea guilty all counts,PENRITH,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+117443,"Vacated, no further proceedings directed",SYDNEY,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,5,0,False,1,False
+103385,Verdict NG all counts,GOSFORD,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,6,0,False,1,False
+128134,Verdict NG all counts,SYDNEY,SEX,L ,1,1,False,False,False,True,False,1,False,1,False,10,0,False,1,False
+124354,Plea guilty all counts,PARRAMATTA,SEX,S ,2,3,False,True,False,False,False,1,False,1,False,9,0,False,1,False
+112262,NFPall outstandg chgs in matter,SYDNEY,SEX,L ,1,1,False,False,False,True,False,1,False,1,False,2,0,False,1,False
+103031,Plea guilty all counts,SYDNEY,CUL,S ,1,1,False,True,False,False,False,1,False,1,False,14,0,False,1,False
+118270,Plea guilty all counts,GRAFTON,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,9,0,False,1,False
+113023,Plea guilty all counts,WOLLONGONG,ASS,S ,1,1,False,True,False,False,False,2,False,2,True,3,1,True,1,False
+110970,Plea guilty all counts,COONAMBLE,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,11,1,True,1,False
+109499,Plea guilty some counts only,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,13,0,False,1,False
+123094,Verd.guilty all counts,SYDNEY,DRU,M ,1,3,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+123797,Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+100577,Verdict NG all counts,CAMPBELLTOWN,ASS,L ,1,1,False,False,False,False,False,1,False,1,False,9,0,False,1,False
+126489,Plea guilty some counts only,NEWCASTLE,ASS,S ,1,2,False,True,False,False,False,1,False,3,True,3,1,True,1,False
+109170,Verdict NG all counts,SYDNEY,ASS,M ,1,1,False,False,False,True,False,1,False,1,False,6,0,False,1,False
+115059,Verd.guilty all counts,SYDNEY,CUL,L ,1,1,False,True,False,False,True,4,False,1,False,18,0,False,1,True
+102621,Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,1,False,2,True,6,0,False,1,False
+130895,Verdict NG directed all counts,BROKEN HILL,SEX,L ,2,3,False,False,False,False,False,2,False,1,False,3,0,False,1,False
+112421,Verd. guilty some counts only,CAMPBELLTOWN,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,7,0,False,1,False
+110377,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,7,0,False,1,False
+117558,Verd.guilty all counts - Judge alone,SYDNEY,ASS,M ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+131060,Plea guilty some counts only,Sydney,HOM,EL,3,5,False,True,False,False,True,2,False,1,False,67,0,False,1,False
+122813,Plea guilty all counts,WOLLONGONG,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,3,1,True,1,False
+128291,Plea guilty some counts only,NEWCASTLE,CSA,S ,1,2,False,True,False,True,False,2,False,1,False,0,1,True,1,False
+105713,Plea guilty some counts only,SYDNEY,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False
+107099,Verd.guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+109219,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,19,0,False,1,False
+104661,Plea guilty all counts,PENRITH,THE,S ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+130852,Plea guilty some counts only,SYDNEY,THE,S ,1,2,False,True,False,True,False,2,False,1,False,1,0,False,1,False
+102615,Plea guilty all counts,TAMWORTH,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False
+109291,Plea guilty some counts only,SYDNEY,ASS,L ,0,1,False,True,False,False,False,1,False,1,False,11,1,True,1,False
+112564,Sentenced(see result note),PARRAMATTA,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,1,0,False,1,False
+124275,Plea guilty all counts,SYDNEY,SEX,S ,1,2,False,True,False,True,False,1,False,1,False,5,1,True,1,False
+101764,Plea guilty some counts only,BEGA,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,8,0,False,1,False
+110278,NFPall outstandg chgs in matter,PENRITH,CSA,L ,0,1,False,False,False,False,False,1,False,1,False,11,0,False,1,False
+118165,Verdict NG all counts,CAMPBELLTOWN,CSA,M ,1,1,False,False,False,True,False,1,False,1,False,5,0,False,1,False
+123041,Plea guilty some counts only,LISMORE,ASS,M ,1,1,False,True,False,False,False,2,False,2,True,1,0,False,1,False
+125593,NFP all oustanding charges in matter,GOSFORD,FRA,L ,1,2,False,False,False,False,False,0,True,1,False,12,0,False,1,False
+130930,Verdict NG all counts,SYDNEY,SEX,S ,1,2,False,False,False,False,False,1,False,1,False,11,0,False,1,False
+104281,Plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+119690,Plea guilty all counts,WOLLONGONG,ASS,M ,1,1,False,True,False,False,False,4,False,1,False,6,1,True,1,False
+125139,"Verdict Not Guilty, Judge Alone",TAMWORTH,CSA,L ,1,1,False,False,False,True,False,1,False,1,False,9,0,False,1,False
+115614,Verdict NG all counts,Dubbo,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,18,1,True,1,False
+125041,Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,True,False,False,0,True,1,False,0,1,True,1,False
+113639,"Verdict Not Guilty, Judge Alone",BEGA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+112492,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+106839,Sentenced(see result note),SYDNEY,ASS,M ,1,1,False,True,False,False,True,1,False,1,False,8,1,True,1,False
+116392,Verd.guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,3,True,4,0,False,1,False
+126599,Verdict NG all counts,SYDNEY,CSA,M ,1,3,False,False,False,False,False,3,False,1,False,8,1,True,1,False
+128539,Sentenced(see result note),TAMWORTH,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,1,0,False,1,False
+107296,Subject deceased,CAMPBELLTOWN,ASS,L ,1,1,False,False,False,False,False,1,False,1,False,6,1,True,1,False
+103282,Plea guilty all counts,SYDNEY,FRA,S ,1,1,False,True,False,False,False,0,True,1,False,15,0,False,1,False
+104501,Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+111555,Verdict NG all counts,QUEANBEYAN,ASS,L ,1,1,False,False,False,False,False,1,False,1,False,8,0,False,1,False
+126187,Plea guilty some counts only,SYDNEY,ROB,L ,1,3,False,True,False,False,False,0,True,1,False,21,0,False,1,False
+114527,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False
+101456,Verdict NG all counts,BATHURST,DRU,L ,1,1,False,True,False,False,False,0,True,2,True,3,0,False,1,False
+103135,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,6,0,False,1,False
+110807,Stay application allowed,COFFS HARBOUR,SEX,VL,1,1,False,False,False,False,False,3,False,1,False,12,0,False,1,False
+127147,Plea guilty all counts,GOSFORD,SEX,S ,1,2,False,True,False,True,False,1,False,1,False,13,0,False,1,True
+117597,Sentenced(see result note),SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+120070,Sentenced(see result note),SYDNEY,THE,M ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,False
+111166,Plea guilty some counts only,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False
+109481,Plea guilty some counts only,EAST MAITLAND,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+120752,Verd.guilty all counts,Sydney,HOM,VL,2,3,False,True,False,True,True,1,False,1,False,52,1,True,1,False
+126662,Verd.guilty some counts only - Judge alone,ORANGE,ASS,S ,1,2,False,True,False,False,False,1,False,1,False,6,1,True,1,False
+111550,Verd.guilty all counts,PARRAMATTA,CUL,L ,2,1,False,True,False,False,True,2,False,1,False,22,0,False,1,True
+104796,Verdict NG all counts,QUEANBEYAN,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,7,0,False,1,False
+107078,NFPall outstandg chgs in matter,PARRAMATTA,ASS,L ,1,1,False,False,False,False,False,1,False,2,True,19,0,False,1,False
+114870,Verdict NG all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,2,False,2,True,0,0,False,1,False
+106514,Plea guilty all counts,WOLLONGONG,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False
+110099,Plea guilty some counts only,TAREE,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,9,1,True,1,False
+122989,No Further Proceedings Directed,LISMORE,SEX,S ,1,1,False,False,False,True,False,1,False,1,False,3,0,False,1,False
+114149,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+101830,Verd. guilty some counts only,PENRITH,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True
+109582,Verdict NG all counts,GOSFORD,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,18,0,False,1,False
+109442,Verd. guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,True,False,1,False,2,True,10,0,False,1,False
+100324,Plea guilty all counts,COFFS HARBOUR,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+104682,Plea guilty all counts,PENRITH,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,17,1,True,1,False
+122973,No Further Proceedings Directed,CAMPBELLTOWN,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,7,0,False,1,False
+108026,NFPall outstandg chgs in matter,SYDNEY,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,13,0,False,1,False
+112735,Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,0,True,1,False,23,0,False,1,False
+102993,Verdict NG directed all counts,INVERELL,CSA,M ,1,1,False,False,False,False,False,1,False,1,False,9,0,False,1,False
+124418,Verdict NG all counts,CAMPBELLTOWN,THE,L ,1,1,False,False,False,False,False,4,False,1,False,10,0,False,1,False
+105850,Plea guilty all counts,PENRITH,DAM,L ,0,1,False,True,False,False,False,1,False,1,False,11,0,False,1,False
+128066,Plea guilty all counts,SYDNEY,ASS,S ,1,2,False,True,False,False,False,0,True,2,True,6,0,False,1,False
+100117,Plea guilty all counts,BEGA,THE,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+115781,Plea guilty all counts,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+117348,No Further Proceedings Directed,PARRAMATTA,ROB,S ,1,1,False,False,False,False,False,0,True,2,True,0,0,False,1,False
+105855,Plea guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+113443,Plea guilty all counts,WOLLONGONG,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,5,1,True,1,False
+102633,Plea guilty some counts only,BROKEN HILL,THE,S ,1,1,False,True,False,False,False,2,False,1,False,2,1,True,1,False
+120778,Verd.guilty all counts,SYDNEY,DAM,VL,2,3,False,True,False,False,False,1,False,1,False,26,0,False,1,True
+122978,"Verdict Not Guilty, Judge Alone",LISMORE,CSA,M ,1,1,False,False,False,True,False,1,False,1,False,14,0,False,1,False
+130156,No Further Proceedings Directed,CAMPBELLTOWN,CSA,M ,1,3,False,False,False,True,False,1,False,1,False,13,0,False,1,False
+111524,Sentenced(see result note),PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+122946,Verd. guilty some counts only,PARRAMATTA,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+107344,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+130066,Plea guilty all counts,SYDNEY,SEX,S ,2,2,False,True,False,True,False,1,False,1,False,6,0,False,1,False
+124882,Plea guilty all counts,CAMPBELLTOWN,ROB,M ,1,3,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+112478,Verd.guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,3,True,11,0,False,1,True
+126824,Plea guilty all counts,PARRAMATTA,ZZZ,S ,3,3,False,True,False,False,False,0,True,4,True,20,0,False,1,True
+100371,Plea guilty all counts,LISMORE,CUL,S ,1,1,False,True,False,False,True,1,False,1,False,19,1,True,1,False
+129559,Verd.guilty some counts only - Judge alone,SYDNEY,CSA,L ,1,2,False,True,False,True,False,6,False,1,False,12,0,False,1,False
+128188,Plea guilty some counts only,SYDNEY,CSA,L ,1,2,False,True,False,True,False,2,False,1,False,11,1,True,1,False
+118091,Plea guilty all counts,PORT MACQUARIE,THE,S ,1,1,False,True,False,False,False,1,False,2,True,3,2,True,1,False
+105175,Plea guilty some counts only,ORANGE,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+120087,Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,2,False,1,False,5,0,False,1,False
+112591,"Verdict Not Guilty, Judge Alone",CAMPBELLTOWN,THE,S ,1,1,False,False,False,False,False,2,False,1,False,1,0,False,1,False
+130380,Plea guilty all counts,SYDNEY,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+121225,Sentenced(see result note),TAREE,CSA,S ,1,1,False,True,False,False,False,2,False,2,True,7,0,False,1,False
+114493,Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+118027,Plea guilty all counts,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+122954,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+114783,Verdict NG all counts,LISMORE,ASS,L ,1,1,False,False,False,False,False,1,False,1,False,20,0,False,1,False
+111181,Verd.guilty all counts,PARRAMATTA,CSA,L ,1,1,False,True,False,True,False,1,False,1,False,4,0,False,1,True
+118208,Plea guilty some counts only,SYDNEY,ROB,S ,1,1,False,True,False,False,False,4,False,2,True,51,2,True,1,False
+101145,Verdict NG all counts,BEGA,CSA,S ,1,1,False,False,False,False,False,3,False,1,False,8,1,True,1,False
+111478,Plea guilty some counts only,PENRITH,SEX,S ,0,1,False,True,False,False,False,1,False,1,False,12,0,False,1,True
+123539,Plea guilty all counts,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+115240,NFP all outstanding charges  - victims wishes,PENRITH,THE,S ,1,1,False,False,False,False,False,1,False,1,False,3,1,True,1,False
+111042,Plea guilty all counts,LISMORE,ZZZ,S ,1,1,False,True,False,True,False,1,False,1,False,4,0,False,1,False
+122535,Plea guilty all counts,WAGGA WAGGA,CUL,S ,1,1,False,True,False,False,True,2,False,1,False,13,1,True,1,False
+108905,Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+111345,Verdict NG all counts,COFFS HARBOUR,THE,M ,1,1,False,False,False,True,False,1,False,1,False,3,1,True,1,False
+106308,"Vacated, no further proceedings directed",PARRAMATTA,ASS,S ,1,1,False,False,False,False,False,4,False,2,True,10,0,False,1,False
+110966,Plea guilty some counts only,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+113243,Plea guilty some counts only,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,9,0,False,1,False
+112617,Plea guilty all counts,EAST MAITLAND,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,3,1,True,1,False
+112793,Verdict NG all counts,SYDNEY,DRU,M ,1,1,False,False,False,False,False,0,True,1,False,3,0,False,1,False
+131168,No Further Proceedings Directed,GOSFORD,CSA,M ,2,3,False,False,False,True,False,3,False,1,False,0,0,False,1,False
+116841,Plea guilty some counts only,PARRAMATTA,CSA,S ,0,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False
+126796,Verd. guilty some counts only,SYDNEY,SEX,VL,1,3,False,True,False,False,False,3,False,1,False,33,0,False,1,False
+100180,Verd.guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,3,False,3,True,80,0,False,1,True
+123763,Verd. guilty some counts only,PARRAMATTA,SEX,L ,1,2,False,True,False,False,False,1,False,1,False,12,0,False,1,False
+131801,No Further Proceedings Directed,SYDNEY,SEX,M ,1,2,False,False,False,True,False,1,False,1,False,4,0,False,1,False
+129022,Verd.guilty all counts,LISMORE,CSA,L ,2,3,False,True,False,True,False,2,False,1,False,6,1,True,1,True
+105361,Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,4,True,25,0,False,1,False
+108647,Verdict NG directed all counts,GOSFORD,FRA,M ,1,1,False,False,False,False,False,0,True,1,False,7,0,False,1,False
+127562,Verd.guilty all counts,PARRAMATTA,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,True
+111701,Plea guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+115579,"Vacated, no further proceedings directed",TAREE,ASS,S ,1,1,False,False,False,False,False,1,False,1,False,2,1,True,1,False
+119574,Plea guilty some counts only,COFFS HARBOUR,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+127117,Verd. guilty some counts only,Newcastle,HOM,L ,2,4,False,True,False,False,True,1,False,1,False,52,1,True,1,False
+112438,Verdict NG all counts,PARRAMATTA,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,13,0,False,1,False
+111691,NFPall outstandg chgs in matter,PARRAMATTA,ROB,S ,1,1,False,False,False,False,False,1,False,1,False,3,0,False,1,False
+113408,Plea guilty some counts only,Sydney,HOM,S ,1,1,False,True,False,False,True,2,False,2,True,50,0,False,1,False
+104021,Plea guilty some counts only,GRIFFITH,ZZZ,L ,1,1,False,True,False,False,False,8,False,4,True,7,1,True,1,False
+112266,Verdict NG all counts,SYDNEY,ROB,L ,1,1,False,False,False,False,False,0,True,1,False,4,0,False,1,False
+126469,Verdict NG - mental illness,GOULBURN,CUL,S ,1,3,False,False,False,False,False,4,False,1,False,6,0,False,1,False
+100916,Verd.guilty all counts,Sydney,HOM,L ,1,1,False,True,False,False,True,3,False,1,False,25,0,False,1,True
+121121,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+126108,Verd. guilty some counts only,SYDNEY,ROB,L ,2,3,False,True,False,False,False,3,False,1,False,19,0,False,1,False
+116390,Stay application allowed,LISMORE,THE,S ,1,1,False,False,False,False,False,1,False,3,True,7,0,False,1,False
+107965,Verdict NG directed all counts,LISMORE,ASS,S ,1,1,False,False,False,False,False,1,False,1,False,1,0,False,1,False
+115534,Plea guilty all counts,SYDNEY,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,False
+117445,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+101424,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,27,0,False,1,False
+115896,Plea guilty some counts only,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,1,True,1,False
+123557,Plea guilty some counts only,GOULBURN,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+113282,Verd. guilty some counts only,SYDNEY,CUL,S ,1,1,False,True,False,False,True,10,False,1,False,20,0,False,1,False
+106933,NFPall outstandg chgs in matter,TAREE,CSA,S ,1,1,True,False,False,False,False,1,False,1,False,6,1,True,1,False
+126964,Verdict NG all counts,GRIFFITH,ASS,L ,1,2,False,False,False,False,False,1,False,1,False,7,1,True,1,False
+114534,Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,3,True,0,0,False,1,False
+127855,"Verdict Not Guilty, Judge Alone",ORANGE,SEX,M ,1,2,False,False,False,False,False,1,False,1,False,3,0,False,1,False
+120312,Verdict NG all counts,WOLLONGONG,SEX,M ,1,1,False,False,False,True,False,1,False,1,False,15,0,False,1,False
+105937,NFPall outstandg chgs in matter,PENRITH,ASS,S ,0,1,False,False,False,False,False,1,False,1,False,8,0,False,1,False
+110723,Verdict NG all counts,GOSFORD,SEX,M ,1,1,False,False,False,False,False,1,False,1,False,8,0,False,1,False
+112958,"Vacated, no further proceedings directed",SYDNEY,THE,L ,1,1,False,False,False,False,False,2,False,1,False,3,1,True,1,False
+103579,Plea guilty all counts,GOSFORD,THE,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False
+111996,"Vacated, no further proceedings directed",Dubbo,ZZZ,L ,1,1,False,False,False,False,False,2,False,1,False,5,1,True,1,False
+106631,Verd. guilty some counts only,SYDNEY,CSA,VL,2,1,False,True,False,False,False,1,False,1,False,33,0,False,1,False
+131300,"Verdict Not Guilty, Judge Alone",PARRAMATTA,ASS,M ,1,2,False,False,False,True,False,1,False,1,False,6,0,False,1,False
+127411,Verdict NG all counts,GOSFORD,CSA,L ,2,3,False,False,False,False,False,3,False,1,False,4,0,False,1,False
+102001,Remitted to Local Court,PARKES,HOM,L ,5,4,False,False,False,True,True,13,False,3,True,8,0,False,1,False
+120772,"Verdict Not Guilty, Judge Alone",SYDNEY,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,1,0,False,1,False
+128122,Verd.guilty all counts,SYDNEY,THE,L ,2,2,False,True,False,False,False,1,False,1,False,17,0,False,1,False
+127700,Verd.guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,True
+119370,Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,True,False,1,False,2,True,9,0,False,1,False
+102796,Plea guilty all counts,WOLLONGONG,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,True
+113938,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False
+119208,Plea guilty some counts only,NEWCASTLE,CUL,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+103358,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,True
+103633,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+108453,Sentenced(see result note),SYDNEY,ROB,S ,1,1,False,True,False,False,False,3,False,4,True,0,4,True,1,False
+129340,Verd. guilty some counts only,PARRAMATTA,CSA,L ,1,1,False,True,False,True,False,2,False,1,False,12,0,False,1,False
+126743,Verdict NG - mental illness,SYDNEY,ASS,L ,2,4,False,False,False,False,False,1,False,1,False,12,0,False,1,False
+109798,Sentenced(see result note),CAMPBELLTOWN,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False
+113817,"Vacated, no further proceedings directed",QUEANBEYAN,ASS,S ,1,1,False,False,False,True,False,1,False,1,False,16,0,False,1,False
+122715,Verd.guilty all counts,TAREE,DAM,M ,1,1,False,True,False,False,False,0,True,1,False,5,1,True,1,False
+124536,Plea guilty some counts only,CAMPBELLTOWN,ZZZ,M ,1,1,False,True,False,False,False,2,False,2,True,12,0,False,1,False
+129252,Plea guilty some counts only,SYDNEY,ROB,S ,1,2,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+113045,Plea guilty all counts,TAMWORTH,ROB,S ,1,1,False,True,False,False,False,0,True,2,True,0,0,False,1,False
+105308,Plea guilty some counts only,SYDNEY,ROB,S ,1,1,True,True,False,False,False,1,False,4,True,15,0,False,1,False
+113011,Verdict NG all counts,NEWCASTLE,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,7,1,True,1,False
+105813,Plea guilty some counts only,PARRAMATTA,ROB,M ,1,1,False,True,False,False,False,12,False,1,False,6,0,False,1,False
+108702,NFPall outstandg chgs in matter,PENRITH,ASS,L ,0,1,False,False,False,True,False,1,False,1,False,6,0,False,1,False
+123301,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+102533,Plea guilty all counts,KATOOMBA,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,9,0,False,1,False
+111032,NFPall outstandg chgs in matter,PARRAMATTA,THE,S ,1,1,False,False,False,False,False,0,True,2,True,11,0,False,1,False
+110568,Plea guilty all counts,PENRITH,DRU,M ,0,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+123743,Plea guilty all counts,SYDNEY,DRU,L ,1,2,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+107498,Plea guilty all counts,SYDNEY,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,11,1,True,1,False
+117838,Verd. guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,3,False,1,False,21,1,True,1,False
+109356,Verd.guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,3,False,2,True,3,2,True,1,False
+106492,Verd.guilty all counts,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,False
+127733,Verdict NG all counts,SYDNEY,ASS,M ,1,2,False,False,False,False,False,1,False,1,False,12,0,False,1,False
+118395,Verdict NG all counts,PARRAMATTA,SEX,L ,1,1,False,False,False,True,False,1,False,1,False,14,0,False,1,False
+130843,Verdict NG all counts,ALBURY,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,12,0,False,1,False
+102365,Verdict NG all counts,PARRAMATTA,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,2,0,False,1,False
+100789,Verdict NG all counts,SYDNEY,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,9,0,False,1,False
+126367,Plea guilty all counts,WOLLONGONG,ASS,L ,1,3,True,True,False,False,False,1,False,1,False,7,0,False,1,False
+120225,Plea guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,False
+124498,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,19,0,False,1,False
+127780,No Further Proceedings Directed,SYDNEY,SEX,S ,1,3,False,False,False,False,False,1,False,2,True,11,0,False,1,False
+124916,Verdict NG - mental illness,ORANGE,ASS,S ,1,1,False,False,False,False,False,2,False,1,False,7,0,False,1,False
+118090,Plea guilty some counts only,WAGGA WAGGA,CSA,S ,1,1,False,True,False,True,False,1,False,1,False,3,0,False,1,False
+119540,Verdict NG all counts,GOSFORD,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,15,0,False,1,False
+125420,Plea guilty some counts only,NEWCASTLE,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+131305,Plea guilty all counts,CAMPBELLTOWN,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+116726,Verdict NG all counts,NEWCASTLE,ASS,L ,1,1,False,True,False,False,False,2,False,4,True,9,1,True,1,False
+101687,Plea guilty all counts,TAMWORTH,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False
+100365,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,16,0,False,1,False
+114312,Plea guilty all counts,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False
+110747,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,12,1,True,1,False
+112112,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,5,0,False,1,False
+126176,Verdict NG all counts,SYDNEY,SEX,L ,2,2,False,False,False,True,False,1,False,1,False,5,0,False,1,False
+110829,Subject deceased,LISMORE,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,5,0,False,1,False
+123357,Plea guilty all counts,SYDNEY,DRU,L ,1,2,False,True,False,False,False,0,True,3,True,7,0,False,1,False
+116248,Plea guilty all counts,GOSFORD,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,10,0,False,1,False
+106567,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,2,2,True,1,False
+129028,Plea guilty all counts,PARRAMATTA,DRU,S ,2,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+125131,Sentenced(see result note),NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,17,0,False,1,False
+122335,Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+117259,Verdict NG all counts,SYDNEY,DRU,M ,0,1,False,False,False,False,False,0,True,2,True,7,0,False,1,False
+128828,Plea guilty some counts only,COFFS HARBOUR,ZZZ,S ,1,2,False,True,False,False,False,0,True,1,False,12,1,True,1,False
+119511,Plea guilty some counts only,PARRAMATTA,THE,S ,1,1,True,True,False,False,False,2,False,1,False,0,0,False,1,True
+109050,Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,8,0,False,1,False
+117803,Sentenced(see result note),SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+121790,Plea guilty all counts,PENRITH,THE,S ,1,3,False,True,False,False,False,1,False,3,True,7,0,False,1,False
+103814,Plea guilty all counts,EAST MAITLAND,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,9,0,False,1,False
+103669,Verd.guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False
+117843,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,3,1,True,1,False
+113602,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,17,0,False,1,False
+126729,Verdict NG all counts,CAMPBELLTOWN,CSA,L ,2,3,False,False,False,True,False,2,False,1,False,10,0,False,1,False
+112945,Plea guilty all counts,GOSFORD,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,False
+130384,Plea guilty some counts only,WOLLONGONG,ASS,S ,1,2,False,True,False,True,False,1,False,1,False,1,0,False,1,False
+110873,Plea guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,True,False,1,False,1,False,4,0,False,1,False
+125801,No Further Proceedings Directed,PENRITH,CSA,L ,2,1,False,False,False,True,False,2,False,1,False,20,0,False,1,False
+121304,Plea guilty all counts,LISMORE,THE,S ,1,1,False,True,False,False,False,0,True,1,False,3,1,True,1,False
+131501,No Further Proceedings Directed,SYDNEY,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,12,1,True,1,False
+131651,"Vacated, no further proceedings directed",CAMPBELLTOWN,CSA,M ,1,2,False,False,False,True,False,1,False,1,False,3,0,False,1,False
+110832,Verd.guilty all counts,PORT MACQUARIE,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False
+102596,Verdict NG all counts,QUEANBEYAN,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,11,0,False,1,False
+109672,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,0,0,False,1,False
+128842,Plea guilty all counts,GOULBURN,ASS,L ,1,1,False,True,False,False,False,2,False,1,False,8,0,False,1,False
+126586,Plea guilty all counts,NEWCASTLE,THE,S ,1,2,False,True,False,False,False,1,False,2,True,10,0,False,1,False
+104025,"Vacated, no further proceedings directed",SYDNEY,ZZZ,S ,1,1,False,False,False,False,False,0,True,1,False,4,0,False,1,False
+101197,Plea guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True
+122942,Plea guilty some counts only,PARRAMATTA,ZZZ,L ,1,1,False,True,False,True,False,1,False,1,False,12,0,False,1,False
+121803,Plea guilty all counts,PARRAMATTA,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+104132,Plea guilty all counts,WOLLONGONG,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False
+128529,Remitted to Local Court,CAMPBELLTOWN,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,False
+125302,No Further Proceedings Directed,COFFS HARBOUR,ZZZ,L ,1,1,False,False,False,True,False,1,False,1,False,1,1,True,1,False
+103032,Plea guilty all counts,PARRAMATTA,THE,S ,1,1,False,True,False,False,False,1,False,1,False,1,1,True,1,False
+123627,Plea guilty some counts only,CAMPBELLTOWN,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+130809,Plea guilty some counts only,PARRAMATTA,CSA,M ,2,3,False,True,False,True,False,3,False,1,False,1,0,False,1,False
+111933,Plea guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,4,False,4,True,12,0,False,1,False
+108196,NFPall outstandg chgs in matter,PARRAMATTA,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,12,0,False,1,False
+123333,Verdict NG all counts,QUEANBEYAN,DRU,L ,1,1,False,False,False,False,False,0,True,1,False,4,0,False,1,False
+116073,Plea guilty some counts only,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+110893,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,True,False,1,False,3,True,16,0,False,1,False
+122422,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,False
+105256,Plea guilty all counts,SYDNEY,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,3,0,False,1,False
+122279,Plea guilty all counts,PARRAMATTA,THE,S ,1,2,False,True,False,True,False,2,False,1,False,4,1,True,1,False
+128421,Plea guilty all counts,SYDNEY,DRU,L ,0,3,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+117197,Plea guilty all counts,GRIFFITH,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,14,0,False,1,False
+102526,Verd.guilty all counts,Sydney,HOM,VL,2,1,False,True,False,False,True,0,True,1,False,167,0,False,1,True
+109760,Plea guilty all counts,WOLLONGONG,THE,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+117434,Plea guilty all counts,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,9,1,True,1,False
+113695,Sentenced(see result note),SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+111266,Plea guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,18,0,False,1,False
+116383,Plea guilty all counts,WOLLONGONG,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,1,1,True,1,False
+110109,Verd.guilty all counts,SYDNEY,DRU,M ,0,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+108534,"Vacated, no further proceedings directed",CAMPBELLTOWN,ROB,S ,1,1,False,False,False,False,False,1,False,1,False,6,0,False,1,False
+103134,Verd.guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True
+121874,"Verdict Not Guilty, Judge Alone",Dubbo,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,11,1,True,1,False
+120806,Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+109455,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+127992,Verd.guilty all counts,SYDNEY,CUL,L ,2,4,True,True,False,False,True,2,False,1,False,13,0,False,1,False
+110539,Plea guilty some counts only,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False
+103894,Venue changed to Supreme Ct,Unknown,HOM,VL,2,1,False,True,False,False,True,0,True,1,False,53,0,False,1,False
+102130,Plea guilty all counts,NEWCASTLE,CUL,S ,1,1,False,True,False,False,True,1,False,1,False,8,0,False,1,False
+112002,NFPall outstandg chgs in matter,PARRAMATTA,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,0,0,False,1,False
+114792,Plea guilty some counts only,GOULBURN,ZZZ,S ,1,1,False,True,False,False,False,1,False,2,True,2,0,False,1,False
+115952,Plea guilty all counts,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,False
+122010,Plea guilty all counts,ARMIDALE,CSA,S ,1,1,False,True,False,True,False,2,False,1,False,3,0,False,1,False
+125447,Plea guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+122112,Verd.guilty all counts,SYDNEY,CSA,VL,2,4,False,True,False,True,False,9,False,2,True,34,0,False,1,False
+115038,NFP all oustanding charges in matter,SYDNEY,ZZZ,S ,1,1,False,False,False,False,False,0,True,3,True,11,0,False,1,False
+108823,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,2,True,9,0,False,1,False
+110957,Verd.guilty all counts,PORT MACQUARIE,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,24,1,True,1,True
+124208,Verdict NG - mental illness,Wagga Wagga,HOM,M ,1,3,True,False,False,True,True,2,False,1,False,3,0,False,1,False
+114882,Verd. guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True
+111693,NFP all outstanding charges  - victims wishes,PARRAMATTA,ASS,S ,1,1,False,False,False,True,False,1,False,1,False,7,0,False,1,False
+126081,Verdict NG all counts,SYDNEY,THE,L ,1,2,False,False,False,True,False,1,False,1,False,1,0,False,1,False
+124849,Plea guilty some counts only,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+127889,"Vacated, no further proceedings directed",NEWCASTLE,CSA,S ,1,2,False,False,False,True,False,1,False,1,False,8,0,False,1,False
+107386,Verd. guilty some counts only,SYDNEY,ROB,M ,1,1,False,True,False,False,False,0,True,1,False,2,1,True,1,False
+100124,Verd.guilty all counts,Sydney,HOM,VL,1,1,True,True,False,False,True,3,False,1,False,117,0,False,1,True
+103054,Plea guilty some counts only,CAMPBELLTOWN,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False
+108780,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,2,True,7,0,False,1,False
+115145,"Verdict Not Guilty, Judge Alone",PARRAMATTA,DAM,VL,1,1,False,False,False,False,False,0,True,1,False,15,0,False,1,False
+112717,Plea guilty all counts,SYDNEY,CSA,S ,1,1,False,True,False,False,False,3,False,1,False,5,0,False,1,False
+128003,Plea guilty all counts,SYDNEY,ASS,S ,1,2,False,True,False,False,False,1,False,2,True,6,0,False,1,False
+101160,Verdict NG all counts,WAGGA WAGGA,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,2,0,False,1,False
+125949,Verd. guilty some counts only,ORANGE,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,14,1,True,1,False
+101774,NFPall outstandg chgs in matter,ALBURY,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,3,0,False,1,False
+115165,Plea guilty all counts,TAMWORTH,DRU,M ,1,1,False,True,False,False,False,0,True,2,True,11,2,True,1,False
+102776,Verd.guilty all counts,PENRITH,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False
+107809,Verd. guilty some counts only,SYDNEY,ZZZ,L ,0,1,False,True,False,False,False,1,False,2,True,13,0,False,1,False
+102507,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+112093,Plea guilty all counts,NEWCASTLE,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+118927,Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,8,0,False,1,False
+118480,Verd. guilty some counts only,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,1,False,1,False,24,0,False,1,True
+112845,Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+124618,Plea guilty all counts,SYDNEY,DRU,L ,1,1,True,True,False,False,False,0,True,1,False,27,0,False,1,False
+107238,Plea guilty all counts,PENRITH,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,1,0,False,1,False
+115363,Verd.guilty all counts - Judge alone,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,31,0,False,1,False
+125894,Verd.guilty all counts,SYDNEY,CSA,L ,3,2,False,True,False,True,False,3,False,2,True,5,0,False,1,True
+109138,NFPall outstandg chgs in matter,GOULBURN,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,2,0,False,1,False
+100334,Plea guilty all counts,PORT MACQUARIE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+130419,Verdict NG all counts,CAMPBELLTOWN,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False
+116931,Verd. guilty some counts only,NEWCASTLE,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,3,1,True,1,False
+130202,Sentenced(see result note),SYDNEY,ASS,M ,1,2,False,True,False,True,False,1,False,1,False,0,0,False,1,False
+103316,Verd. guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,1,False,2,True,14,0,False,1,True
+125912,Plea guilty some counts only,NEWCASTLE,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,3,0,False,1,False
+110634,Verd.guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+100471,Plea guilty some counts only,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,1,False,2,True,3,0,False,1,False
+101754,NFPall outstandg chgs in matter,PARRAMATTA,CSA,S ,1,1,False,False,False,False,False,0,True,1,False,10,0,False,1,False
+124907,Verdict NG all counts,SYDNEY,SEX,L ,1,2,False,False,False,False,False,1,False,1,False,7,0,False,1,False
+122113,Sentenced(see result note),SYDNEY,CUL,L ,1,1,False,True,False,False,True,4,False,1,False,6,0,False,1,False
+101803,Verd.guilty all counts,GOSFORD,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,True
+112924,Plea guilty all counts,PORT MACQUARIE,THE,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+118337,"Vacated, no further proceedings directed",TAREE,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,8,0,False,1,False
+125575,Plea guilty some counts only,PORT MACQUARIE,CSA,M ,1,2,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+106645,NFPall outstandg chgs in matter,PENRITH,SEX,L ,0,1,False,False,False,False,False,1,False,1,False,10,0,False,1,False
+115305,Verdict NG - mental illness,PARRAMATTA,ASS,M ,1,1,False,False,False,False,False,1,False,1,False,6,0,False,1,False
+110553,Plea guilty some counts only,WOLLONGONG,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+115188,Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,21,0,False,1,False
+109892,Plea guilty some counts only,GOULBURN,ASS,S ,1,1,False,True,False,True,True,2,False,1,False,9,0,False,1,False
+100008,Plea guilty some counts only,SYDNEY,SEX,S ,2,2,True,True,False,False,False,3,False,1,False,4,0,False,1,False
+108359,Plea guilty some counts only,PORT MACQUARIE,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,12,1,True,1,True
+119884,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,0,1,True,1,False
+119895,Verd. guilty some counts only,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,True
+117461,Plea guilty some counts only,Dubbo,THE,S ,1,1,False,True,False,False,False,2,False,2,True,2,2,True,1,False
+123810,Plea guilty all counts,COFFS HARBOUR,ASS,L ,1,2,False,True,False,False,False,1,False,2,True,21,2,True,1,False
+109682,Verdict NG all counts,PARRAMATTA,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,3,0,False,1,False
+116491,Verdict NG all counts,BEGA,ASS,L ,1,1,False,False,False,False,False,2,False,1,False,4,0,False,1,False
+130937,Plea guilty some counts only,PARRAMATTA,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+110593,Verd.guilty all counts,SYDNEY,ROB,L ,0,1,False,True,False,False,False,3,False,1,False,29,0,False,1,True
+116057,Plea guilty all counts,TAMWORTH,CSA,M ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False
+130722,Stay application allowed,BROKEN HILL,SEX,M ,1,2,False,False,False,True,False,1,False,1,False,0,1,True,1,False
+130403,Verd. guilty some counts only,SYDNEY,SEX,M ,1,3,False,True,False,True,False,1,False,1,False,11,0,False,1,False
+123776,Verdict NG all counts,PENRITH,CSA,M ,1,1,False,False,False,False,False,1,False,1,False,11,1,True,1,False
+114692,Verdict NG all counts,SYDNEY,SEX,L ,1,1,False,False,False,False,False,2,False,1,False,8,0,False,1,False
+111230,NFPall outstandg chgs in matter,BATHURST,ASS,M ,0,1,False,False,False,False,False,1,False,1,False,2,0,False,1,False
+121301,Plea guilty all counts,PENRITH,THE,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+121575,Verd. guilty some counts only,NEWCASTLE,ROB,M ,1,1,False,True,False,False,False,2,False,2,True,9,0,False,1,False
+106861,NFPall outstandg chgs in matter,PARRAMATTA,ZZZ,L ,1,1,False,False,False,False,False,1,False,1,False,2,1,True,1,False
+116339,Verd.guilty all counts,CAMPBELLTOWN,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,13,0,False,1,False
+113664,Plea guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,2,False,2,True,4,0,False,1,False
+114060,Plea guilty all counts,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+129179,"Verdict Not Guilty, Judge Alone",LISMORE,CSA,L ,0,4,False,False,False,False,False,1,False,1,False,18,1,True,1,False
+131584,Plea guilty all counts,SYDNEY,ASS,S ,1,2,False,True,False,True,False,1,False,1,False,7,0,False,1,False
+108091,Plea guilty all counts,TAMWORTH,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,7,1,True,1,False
+102809,NFPall outstandg chgs in matter,PARRAMATTA,ROB,S ,1,1,False,False,False,False,False,1,False,1,False,3,0,False,1,False
+119824,Verd.guilty all counts,SYDNEY,THE,L ,1,1,False,True,False,False,False,2,False,2,True,6,0,False,1,True
+112537,Plea guilty some counts only,PARRAMATTA,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,9,0,False,1,False
+128671,Plea guilty all counts,SYDNEY,DRU,S ,0,3,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+113627,Verdict NG all counts,GRAFTON,ROB,L ,1,1,False,False,False,False,False,2,False,2,True,1,1,True,1,False
+103294,Plea guilty all counts,PENRITH,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+125687,Verd. guilty some counts only,LISMORE,CSA,VL,1,3,False,True,False,False,False,8,False,1,False,38,0,False,1,False
+113966,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+118778,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,3,True,12,2,True,1,False
+113410,Plea guilty some counts only,LISMORE,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,5,1,True,1,False
+121950,No Further Proceedings Directed,WOLLONGONG,CSA,L ,1,1,False,False,False,True,False,1,False,2,True,6,2,True,1,False
+117851,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,11,False,4,True,1,1,True,1,False
+126059,Verdict NG all counts,PARRAMATTA,CSA,L ,1,3,False,False,False,False,False,1,False,1,False,9,0,False,1,False
+104161,Sentenced(see result note),SYDNEY,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,1,0,False,1,False
+126368,Verd. guilty some counts only,PENRITH,SEX,L ,1,3,False,True,False,True,False,2,False,1,False,13,1,True,1,False
+103892,Plea guilty all counts,ALBURY,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+120854,Plea guilty all counts,PENRITH,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,13,0,False,1,False
+125235,Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,8,0,False,1,False
+119098,"Verdict Not Guilty, Judge Alone",SYDNEY,ROB,M ,1,1,False,True,False,False,False,1,False,3,True,4,1,True,1,False
+105271,Plea guilty some counts only,LISMORE,ASS,M ,1,1,False,True,False,False,False,2,False,1,False,1,0,False,1,False
+115167,Plea guilty all counts,SYDNEY,ASS,S ,0,1,False,True,False,False,False,3,False,1,False,0,0,False,1,False
+115882,"Vacated, no further proceedings directed",PARRAMATTA,ROB,L ,1,1,False,False,False,False,False,2,False,1,False,8,0,False,1,False
+101855,Plea guilty all counts,NEWCASTLE,CUL,S ,1,1,False,True,False,False,True,1,False,1,False,8,0,False,1,False
+100383,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,True
+117986,Plea guilty all counts,PENRITH,SEX,S ,1,1,False,True,False,False,False,2,False,1,False,3,0,False,1,False
+106553,Plea guilty some counts only,EAST MAITLAND,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False
+122404,Sentenced(see result note),SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+112940,Plea guilty some counts only,NEWCASTLE,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,6,0,False,1,False
+100701,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,3,1,True,1,False
+129118,No Further Proceedings Directed,KATOOMBA,CSA,S ,2,2,False,False,False,True,False,2,False,1,False,10,1,True,1,False
+103442,Plea guilty all counts,PENRITH,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False
+131819,Verdict NG all counts,BROKEN HILL,ASS,M ,1,2,False,False,False,False,False,1,False,1,False,7,1,True,1,False
+107607,NFPall outstandg chgs in matter,CAMPBELLTOWN,CUL,S ,1,1,False,False,False,False,True,0,True,1,False,10,0,False,1,False
+127098,"Vacated, no further proceedings directed",SYDNEY,CSA,S ,2,3,False,False,False,False,False,2,False,1,False,0,0,False,1,False
+130672,Verd. guilty some counts only,SYDNEY,CSA,L ,1,2,False,True,False,False,False,1,False,1,False,21,0,False,1,False
+114588,Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+117500,Plea guilty all counts,CAMPBELLTOWN,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,23,0,False,1,False
+124631,Verdict NG all counts,CAMPBELLTOWN,CSA,L ,1,1,False,False,False,False,False,2,False,1,False,4,0,False,1,False
+127126,"Verdict Not Guilty, Judge Alone",GRAFTON,THE,S ,2,2,False,False,False,True,False,1,False,2,True,9,0,False,1,False
+115151,Sentenced(see result note),PARRAMATTA,ROB,S ,0,1,False,True,False,False,False,2,False,1,False,3,0,False,1,False
+120197,Plea guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+103475,Verd. guilty some counts only,ARMIDALE,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,1,2,True,1,False
+105536,Verd.guilty all counts,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,True
+111400,Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,7,0,False,1,False
+128313,"Verdict Not Guilty, Judge Alone",SYDNEY,DRU,L ,0,3,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+126570,Plea guilty all counts,SYDNEY,ASS,S ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,True
+104131,Verd. guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,2,False,2,True,11,0,False,1,False
+130768,Verdict NG all counts,SYDNEY,SEX,L ,1,3,False,False,False,True,False,1,False,1,False,9,0,False,1,False
+104947,Plea guilty all counts,NEWCASTLE,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+115069,Sentenced(see result note),SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+120961,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,True
+107474,NFPall outstandg chgs in matter,Sydney,HOM,L ,1,1,False,False,False,False,True,0,True,1,False,0,0,False,1,False
+125097,Remitted to Local Court,Dubbo,CUL,S ,1,2,False,False,False,False,True,3,False,1,False,0,0,False,1,False
+116633,"Vacated, no further proceedings directed",TAREE,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,2,1,True,1,False
+111505,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,13,0,False,1,False
+113036,Plea guilty some counts only,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+117171,Verd.guilty all counts,PARRAMATTA,CSA,M ,1,1,False,True,False,False,False,0,True,1,False,10,0,False,1,False
+101823,Verd.guilty all counts,SYDNEY,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,6,1,True,1,True
+108946,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+122029,Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+126870,"Verdict Not Guilty, Judge Alone",SYDNEY,CSA,L ,1,2,False,False,False,False,False,1,False,1,False,2,0,False,1,False
+126951,Verd.guilty all counts,PENRITH,ZZZ,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+102074,Plea guilty all counts,Dubbo,ASS,S ,1,1,False,True,False,False,False,1,False,2,True,8,1,True,1,False
+126380,Verd.guilty all counts,NEWCASTLE,CSA,L ,1,2,False,True,False,True,False,2,False,1,False,7,0,False,1,False
+121206,Plea guilty some counts only,ALBURY,CSA,S ,1,1,False,True,False,True,False,1,False,1,False,10,1,True,1,False
+104041,Verd.guilty all counts,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,2,False,3,True,11,0,False,1,True
+112052,Plea guilty all counts,PARRAMATTA,SEX,S ,0,1,False,True,False,False,False,1,False,1,False,12,1,True,1,False
+102701,Verd.guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True
+115761,Plea guilty all counts,SYDNEY,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+117695,Verdict NG directed all counts,SYDNEY,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,4,0,False,1,False
+117012,Verdict NG all counts,NOWRA,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False
+103224,Venue changed to Supreme Ct,Unknown,HOM,S ,1,1,False,False,False,False,True,0,True,1,False,93,0,False,1,False
+105209,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,2,0,False,1,False
+106006,Verdict NG all counts,SYDNEY,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,17,0,False,1,False
+113099,Plea guilty some counts only,PENRITH,ROB,S ,0,1,False,True,False,False,False,4,False,1,False,2,0,False,1,False
+111552,Sentenced(see result note),SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False
+102991,Plea guilty all counts,PARRAMATTA,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,12,0,False,1,False
+121583,"Verdict Not Guilty, Judge Alone",SYDNEY,CSA,M ,1,1,False,False,False,True,False,1,False,1,False,11,0,False,1,False
+101022,Verd.guilty all counts,SYDNEY,TRA,L ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True
+120226,Verdict NG all counts,SYDNEY,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,4,0,False,1,False
+114456,Verdict NG all counts,NEWCASTLE,ROB,L ,1,1,False,False,False,False,False,6,False,1,False,3,0,False,1,False
+115306,Verdict NG all counts,SYDNEY,CSA,L ,1,1,False,False,False,True,False,3,False,1,False,15,0,False,1,False
+113909,Plea guilty all counts,PARRAMATTA,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False
+107782,Verdict NG all counts,CAMPBELLTOWN,ASS,L ,1,1,False,False,False,False,False,2,False,1,False,1,0,False,1,False
+117809,Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,8,0,False,1,False
+123977,Verd. guilty some counts only,PORT MACQUARIE,ASS,S ,1,2,False,True,False,False,False,1,False,1,False,7,0,False,1,False
+121022,"Vacated, no further proceedings directed",WOLLONGONG,DRU,M ,1,1,False,False,False,False,False,0,True,1,False,1,0,False,1,False
+120283,Plea guilty all counts,PARRAMATTA,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+108252,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+126008,Plea guilty all counts,SYDNEY,ROB,S ,1,2,False,True,False,False,False,1,False,1,False,11,0,False,1,False
+101866,Plea guilty all counts,Dubbo,ASS,M ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False
+128074,Verdict NG all counts,PENRITH,THE,L ,1,2,False,False,False,False,False,0,True,1,False,5,1,True,1,False
+128765,No Further Proceedings Directed,PENRITH,SEX,L ,1,2,False,False,False,False,False,1,False,1,False,9,0,False,1,False
+130742,Verd.guilty all counts,SYDNEY,SEX,L ,1,2,False,True,False,False,False,1,False,1,False,7,0,False,1,False
+119461,Verd. guilty some counts only,Dubbo,CSA,L ,1,1,False,True,True,False,False,1,False,1,False,11,0,False,1,True
+119090,Venue changed to District Ct,Sydney,HOM,L ,1,1,False,False,False,True,True,4,False,1,False,37,1,True,1,False
+117476,Verd.guilty all counts,TAREE,CSA,L ,1,1,False,True,False,False,False,2,False,1,False,5,0,False,1,False
+101932,Verd.guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,False
+128182,Plea guilty all counts,SYDNEY,CSA,VL,4,3,False,True,False,False,False,7,False,1,False,9,0,False,1,False
+124479,Plea guilty some counts only,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+121088,Sentenced(see result note),SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False
+123439,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+123035,Plea guilty all counts,NOWRA,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,3,1,True,1,False
+107878,Verd.guilty all counts,NEWCASTLE,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True
+129379,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,2,False,2,True,3,2,True,1,False
+111093,Verd. guilty some counts only,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+126999,Verd. guilty some counts only,NEWCASTLE,SEX,VL,2,4,True,True,False,False,False,1,False,1,False,40,0,False,1,True
+124851,Verd.guilty all counts,WAGGA WAGGA,SEX,L ,1,1,False,True,False,False,False,2,False,1,False,19,1,True,1,True
+104843,Plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,34,0,False,1,False
+130067,Plea guilty all counts,CAMPBELLTOWN,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+127105,Plea guilty all counts,SYDNEY,ASS,S ,1,1,True,True,False,False,True,2,False,1,False,1,0,False,1,False
+130337,Plea guilty some counts only,CAMPBELLTOWN,ASS,S ,1,2,False,True,False,True,False,1,False,1,False,3,0,False,1,False
+114413,Verdict NG all counts,ARMIDALE,CSA,M ,1,1,False,False,False,False,False,3,False,1,False,6,0,False,1,False
+102638,Verd. guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,2,False,1,False,40,0,False,1,False
+102852,Plea guilty all counts,CAMPBELLTOWN,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+118246,Verdict NG all counts,ORANGE,ASS,M ,1,1,False,False,False,False,False,1,False,1,False,7,0,False,1,False
+107315,Sentenced(see result note),SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+128769,No Further Proceedings Directed,GOSFORD,ROB,S ,1,2,False,False,False,False,False,1,False,1,False,0,1,True,1,False
+123175,Plea guilty some counts only,GRIFFITH,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False
+126682,No Further Proceedings Directed,WAGGA WAGGA,THE,S ,1,2,False,True,False,False,False,1,False,1,False,0,1,True,1,False
+108391,Verd.guilty all counts,COFFS HARBOUR,CSA,L ,1,1,False,True,False,False,False,2,False,1,False,5,0,False,1,False
+116463,Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False
+118647,Plea guilty all counts,COFFS HARBOUR,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+115830,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False
+130203,Verdict NG all counts,CAMPBELLTOWN,SEX,L ,2,2,False,False,False,False,False,1,False,1,False,5,0,False,1,False
+103400,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+114129,Verdict NG all counts,NEWCASTLE,SEX,M ,1,1,False,False,False,False,False,1,False,1,False,4,0,False,1,False
+106803,Verd.guilty all counts,SYDNEY,ZZZ,L ,0,1,False,True,False,False,False,1,False,2,True,7,0,False,1,True
+118985,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+106128,Verdict NG all counts,CAMPBELLTOWN,ASS,S ,1,1,False,False,False,False,False,0,True,1,False,6,0,False,1,False
+106115,Plea guilty all counts,SYDNEY,SEX,S ,1,1,False,True,False,False,False,0,True,1,False,19,0,False,1,False
+106122,Plea guilty all counts,GOSFORD,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+109180,Verd.guilty all counts,COFFS HARBOUR,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,19,1,True,1,False
+109578,Plea guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,4,0,False,1,False
+128812,Sentenced(see result note),SYDNEY,SEX,M ,1,2,False,True,False,False,False,1,False,2,True,4,0,False,1,False
+123085,Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+127788,Plea guilty all counts,NEWCASTLE,ZZZ,S ,0,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+116964,Sentenced(see result note),Sydney,HOM,L ,1,1,False,True,False,False,True,2,False,1,False,23,0,False,1,False
+104325,Plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,7,0,False,1,False
+114367,Plea guilty all counts,PARRAMATTA,ROB,L ,2,1,False,True,False,False,False,3,False,4,True,10,0,False,1,False
+103870,Plea guilty some counts only,Sydney,HOM,L ,0,1,False,True,False,False,True,2,False,1,False,28,0,False,1,False
+122393,Plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+100991,Plea guilty all counts,SYDNEY,ROB,VL,1,1,False,True,False,False,False,0,True,2,True,18,0,False,1,False
+130511,Verdict NG all counts,SYDNEY,SEX,S ,1,1,False,False,False,False,False,2,False,1,False,18,0,False,1,False
+123532,Plea guilty some counts only,PENRITH,THE,L ,1,1,False,True,False,False,False,3,False,1,False,3,1,True,1,False
+100328,Verd. guilty some counts only,PENRITH,ASS,L ,1,1,False,True,False,False,True,1,False,1,False,18,0,False,1,True
+105475,Plea guilty some counts only,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+110478,Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,0,True,2,True,10,0,False,1,False
+110631,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False
+103042,Sentenced(see result note),SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+116965,Verdict NG all counts,PARRAMATTA,SEX,L ,1,1,False,False,False,False,False,2,False,1,False,6,0,False,1,False
+118757,Sentenced(see result note),SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False
+115918,Plea guilty all counts,CAMPBELLTOWN,ROB,S ,0,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False
+109271,Verd.guilty all counts,CAMPBELLTOWN,ROB,L ,1,1,False,True,False,False,False,1,False,2,True,14,0,False,1,False
+122832,Plea guilty all counts,SYDNEY,ROB,S ,1,2,False,True,False,False,False,1,False,2,True,4,2,True,1,False
+102416,Plea guilty all counts,PARRAMATTA,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,13,0,False,1,False
+100279,Plea guilty all counts,GOSFORD,CUL,S ,1,1,False,True,False,False,True,2,False,1,False,23,0,False,1,False
+105596,Verd.guilty all counts,GOSFORD,ASS,L ,1,1,False,True,False,False,False,2,False,1,False,18,0,False,1,True
+100747,Plea guilty all counts,CAMPBELLTOWN,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False
+123098,Verd. guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+114728,Verdict NG all counts,PARRAMATTA,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,6,0,False,1,False
+105127,NFPall outstandg chgs in matter,SYDNEY,ASS,S ,1,1,False,False,False,False,False,0,True,1,False,22,0,False,1,False
+115843,Plea guilty some counts only,Dubbo,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False
+130220,Verdict NG all counts,BEGA,CSA,L ,1,3,False,False,False,False,False,1,False,1,False,3,0,False,1,False
+110776,Verd.guilty all counts,SYDNEY,ROB,L ,0,1,False,True,False,False,False,0,True,2,True,21,2,True,1,False
+130680,Plea guilty some counts only,CAMPBELLTOWN,CSA,M ,2,2,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+120786,"Verdict Not Guilty, Judge Alone",PARRAMATTA,ROB,S ,1,1,False,False,False,False,False,1,False,1,False,0,0,False,1,False
+113520,Plea guilty some counts only,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+127683,Verd.guilty all counts,SYDNEY,THE,L ,0,3,False,True,False,False,False,2,False,3,True,28,3,True,1,True
+110742,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,4,1,True,1,False
+121071,Plea guilty some counts only,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+106199,Verdict NG all counts,SYDNEY,THE,S ,1,1,False,False,False,False,False,1,False,1,False,3,0,False,1,False
+116874,Verdict NG all counts,PARRAMATTA,ROB,L ,1,1,False,False,False,False,False,4,False,1,False,8,0,False,1,False
+124523,"Vacated, no further proceedings directed",WOLLONGONG,ASS,M ,1,1,False,False,False,False,True,1,False,3,True,144,1,True,1,False
+121917,Plea guilty all counts,CAMPBELLTOWN,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+105849,Verdict NG all counts,SYDNEY,ASS,S ,1,1,False,False,False,False,False,0,True,1,False,17,0,False,1,False
+109179,"Vacated, no further proceedings directed",COFFS HARBOUR,CSA,L ,1,1,False,False,False,False,False,2,False,1,False,20,0,False,1,False
+127904,"Verdict Not Guilty, Judge Alone",ALBURY,CSA,L ,2,2,False,False,False,True,False,3,False,1,False,5,0,False,1,False
+103423,Plea guilty all counts,SYDNEY,DAM,S ,1,1,False,True,False,False,False,0,True,1,False,13,0,False,1,True
+102085,NFPall outstandg chgs in matter,SYDNEY,SEX,S ,1,1,True,False,False,False,False,1,False,1,False,14,1,True,1,False
+103304,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,8,0,False,1,True
+125203,No Further Proceedings Directed,GOSFORD,CSA,M ,1,2,False,False,False,True,False,1,False,1,False,5,0,False,1,False
+123181,Verd. guilty some counts only,BEGA,ASS,L ,1,1,False,True,False,True,False,2,False,1,False,0,1,True,1,False
+113657,NFP all oustanding charges in matter,Sydney,HOM,S ,1,1,False,False,False,False,True,7,False,1,False,17,1,True,1,False
+124803,Plea guilty all counts,NEWCASTLE,THE,M ,1,1,False,True,False,False,False,2,False,2,True,3,0,False,1,False
+108820,Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,7,0,False,1,False
+129889,Verdict NG all counts,CAMPBELLTOWN,SEX,M ,1,2,False,False,False,True,False,1,False,1,False,5,0,False,1,False
+130661,Verd.guilty all counts,KATOOMBA,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+107506,Sentenced(see result note),SYDNEY,ROB,S ,3,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+119788,Verd.guilty all counts - Judge alone,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+118591,Plea guilty all counts,PENRITH,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+119241,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,2,False,1,False,7,0,False,1,False
+113212,Verd. guilty some counts only,SYDNEY,CSA,S ,1,1,False,True,False,False,False,4,False,1,False,14,0,False,1,True
+126037,Verdict NG all counts,PARRAMATTA,ROB,L ,1,1,False,False,False,False,False,1,False,3,True,3,0,False,1,False
+103545,Plea guilty all counts,BATHURST,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+118597,Plea guilty all counts,WOLLONGONG,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,True
+101530,Plea guilty all counts,CAMPBELLTOWN,ASS,VL,1,1,False,True,False,False,False,2,False,5,True,33,5,True,1,False
+126514,Verd.guilty all counts,SYDNEY,DRU,S ,2,3,False,True,False,False,False,0,True,2,True,29,0,False,1,False
+112279,NFPall outstandg chgs in matter,PARRAMATTA,ROB,S ,1,1,False,False,False,False,False,1,False,1,False,5,0,False,1,False
+109049,Plea guilty some counts only,WOLLONGONG,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,14,1,True,1,False
+100587,Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,24,0,False,1,True
+119158,Verd.guilty all counts,Sydney,HOM,VL,1,1,False,True,False,False,True,1,False,1,False,78,0,False,1,False
+109333,Plea guilty all counts,BATHURST,ASS,M ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False
+105660,Verd. guilty some counts only,SYDNEY,ASS,VL,1,1,False,True,False,False,False,0,True,1,False,27,0,False,1,True
+114678,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,3,False,1,False,2,1,True,1,False
+130576,Verdict NG directed all counts,SYDNEY,SEX,M ,1,2,False,False,False,False,False,1,False,1,False,8,0,False,1,False
+112393,Verd.guilty all counts,WOLLONGONG,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+125328,Plea guilty some counts only,SYDNEY,CSA,M ,1,3,False,True,False,False,False,8,False,1,False,39,0,False,1,False
+119995,Verdict NG all counts,PARRAMATTA,CUL,M ,1,1,False,False,False,False,True,1,False,1,False,10,0,False,1,False
+118014,Plea guilty some counts only,PARRAMATTA,CSA,S ,1,1,False,True,False,True,False,2,False,1,False,2,0,False,1,False
+101626,Plea guilty some counts only,PENRITH,ASS,L ,0,1,False,True,False,False,False,1,False,1,False,31,0,False,1,True
+117516,Verd.guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,13,1,True,1,False
+119197,Verd. guilty some counts only,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,True
+122773,Plea guilty some counts only,PARRAMATTA,CSA,L ,2,1,False,True,False,True,False,3,False,1,False,22,0,False,1,False
+130477,Verd.guilty all counts,TAMWORTH,CSA,M ,1,3,False,True,False,True,False,1,False,1,False,7,0,False,1,False
+127486,"Verdict Not Guilty, Judge Alone",LISMORE,DRU,S ,1,3,False,False,False,False,False,0,True,1,False,25,0,False,1,False
+126442,Plea guilty some counts only,SYDNEY,ROB,L ,2,2,False,True,False,False,False,3,False,4,True,0,0,False,1,False
+108013,Plea guilty all counts,CAMPBELLTOWN,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+130881,Plea guilty some counts only,NEWCASTLE,DRU,S ,0,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+125655,Verd.guilty all counts,SYDNEY,SEX,L ,1,2,False,True,False,True,False,1,False,1,False,6,0,False,1,False
+108944,Plea guilty all counts,PENRITH,ROB,L ,0,1,False,True,False,False,False,1,False,2,True,6,2,True,1,False
+107786,Plea guilty some counts only,SYDNEY,CSA,S ,1,1,False,True,False,False,False,6,False,1,False,4,0,False,1,False
+131219,Sentenced(see result note),SYDNEY,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,6,0,False,1,True
+114045,Verdict NG all counts,GOSFORD,DRU,M ,1,1,False,False,False,False,False,0,True,1,False,6,0,False,1,False
+101131,Verdict NG directed all counts,GOSFORD,THE,S ,1,1,False,False,False,False,False,0,True,1,False,1,0,False,1,False
+106335,Plea guilty all counts,WAGGA WAGGA,DAM,S ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False
+107112,Plea guilty all counts,SYDNEY,TRA,S ,1,1,False,True,False,False,True,1,False,1,False,11,0,False,1,True
+128877,Verd. guilty some counts only,SYDNEY,CSA,L ,1,2,False,True,False,True,False,1,False,1,False,4,0,False,1,False
+124569,Plea guilty all counts,GOSFORD,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+105910,Plea guilty all counts,ARMIDALE,DAM,S ,1,1,False,True,False,False,False,0,True,1,False,20,0,False,1,False
+116371,Plea guilty all counts,GOSFORD,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+117154,Verd.guilty all counts - Judge alone,GOULBURN,ROB,L ,1,1,False,True,False,False,False,0,True,2,True,26,0,False,1,True
+115258,Plea guilty some counts only,ALBURY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,True
+123808,No Further Proceedings Directed,SYDNEY,CSA,L ,1,3,False,True,False,False,False,1,False,2,True,7,0,False,1,True
+123985,Verd. guilty some counts only,SYDNEY,CSA,L ,1,2,False,True,False,True,False,1,False,1,False,15,0,False,1,True
+118489,Plea guilty all counts,PORT MACQUARIE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,6,1,True,1,True
+130927,"Vacated, no further proceedings directed",ALBURY,THE,S ,1,3,False,False,False,True,False,1,False,1,False,1,1,True,1,False
+126808,Verd. guilty some counts only,SYDNEY,CSA,L ,3,4,False,True,False,False,False,4,False,1,False,14,0,False,1,False
+125613,Verdict NG - mental illness,LISMORE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False
+123024,Plea guilty some counts only,GOULBURN,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+117043,Verd.guilty all counts,CAMPBELLTOWN,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,3,1,True,1,False
+104119,Plea guilty all counts,LISMORE,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,6,0,False,1,True
+126984,No Further Proceedings Directed,PARRAMATTA,SEX,S ,1,2,False,False,False,False,False,2,False,1,False,3,0,False,1,False
+122958,Plea guilty some counts only,QUEANBEYAN,THE,S ,1,1,False,True,False,False,False,0,True,1,False,4,1,True,1,False
+122333,Verd.guilty some counts only - Judge alone,NEWCASTLE,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,10,0,False,1,False
+129157,Plea guilty all counts,NEWCASTLE,CSA,S ,2,2,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+105062,Verd.guilty all counts,SYDNEY,ROB,M ,1,1,False,True,False,False,False,0,True,1,False,84,0,False,1,False
+101292,Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,True
+120099,Plea guilty some counts only,GOSFORD,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+118637,NFP all oustanding charges in matter,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,3,False,1,False,2,0,False,1,False
+118944,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+126473,Plea guilty all counts,NEWCASTLE,DRU,M ,1,1,False,True,False,False,False,0,True,2,True,4,1,True,1,False
+107653,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+127046,Plea guilty some counts only,BEGA,THE,S ,1,1,False,True,False,True,False,2,False,1,False,5,0,False,1,False
+114098,Verdict NG all counts,NEWCASTLE,SEX,M ,1,1,False,False,False,False,False,1,False,1,False,4,0,False,1,False
+112959,Plea guilty some counts only,SYDNEY,THE,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+127028,Plea guilty some counts only,Dubbo,THE,S ,1,2,False,True,False,False,False,2,False,1,False,0,1,True,1,False
+118861,Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False
+124041,Plea guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True
+126365,Plea guilty some counts only,GOSFORD,ROB,L ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+109527,Plea guilty all counts,SYDNEY,CSA,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+130915,Verd. guilty some counts only,PARRAMATTA,CSA,S ,1,3,False,True,False,True,False,1,False,1,False,4,0,False,1,False
+130326,No Further Proceedings Directed,NOWRA,CSA,L ,1,3,False,False,False,True,False,2,False,1,False,1,0,False,1,False
+126612,Verd. guilty some counts only,NEWCASTLE,CSA,S ,1,2,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+115871,Plea guilty all counts,PARRAMATTA,ASS,S ,0,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+112404,Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,6,0,False,1,False
+104679,NFPall outstandg chgs in matter,COONAMBLE,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,4,1,True,1,False
+127197,Verdict NG all counts,SYDNEY,ZZZ,S ,1,1,False,False,False,False,False,2,False,1,False,8,0,False,1,False
+129563,Verdict NG all counts,SYDNEY,SEX,L ,0,1,False,False,False,False,False,1,False,1,False,10,0,False,1,False
+125107,Plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False
+125481,Plea guilty all counts,TAMWORTH,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,26,0,False,1,False
+110025,Plea guilty some counts only,SYDNEY,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,False
+109667,Verdict NG all counts,GRIFFITH,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,5,1,True,1,False
+110623,Plea guilty some counts only,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,10,0,False,1,False
+115485,Plea guilty some counts only,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,3,0,False,1,False
+113354,Verd. guilty some counts only,NEWCASTLE,SEX,L ,1,1,False,True,False,False,False,2,False,1,False,8,0,False,1,False
+106232,NFPall outstandg chgs in matter,GOULBURN,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,2,0,False,1,False
+122914,Verdict NG all counts,SYDNEY,DRU,L ,1,3,False,False,False,False,False,0,True,1,False,19,0,False,1,False
+114664,Plea guilty all counts,NEWCASTLE,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False
+107173,Plea guilty all counts,COFFS HARBOUR,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+107870,Plea guilty all counts,PENRITH,ASS,L ,0,1,False,True,False,False,False,2,False,1,False,9,1,True,1,False
+118494,Plea guilty all counts,SYDNEY,ROB,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+123190,"Verdict Not Guilty, Judge Alone",CAMPBELLTOWN,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,8,0,False,1,False
+109838,Plea guilty all counts,CAMPBELLTOWN,ASS,S ,0,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False
+117970,NFP all oustanding charges in matter,SYDNEY,ZZZ,L ,1,1,False,False,False,False,False,0,True,1,False,0,0,False,1,False
+117017,Verdict NG all counts,PARRAMATTA,CSA,L ,1,1,False,False,False,False,False,2,False,1,False,9,0,False,1,False
+101641,Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,4,False,2,True,9,0,False,1,False
+124522,No Further Proceedings Directed,PENRITH,ASS,M ,1,1,False,False,False,False,False,1,False,1,False,6,1,True,1,False
+106410,Remitted to Local Court,EAST MAITLAND,DRU,S ,1,1,False,False,False,False,False,0,True,1,False,1,0,False,1,False
+102708,Sentenced(see result note),PARRAMATTA,HOM,S ,1,1,False,True,False,False,True,1,False,1,False,0,0,False,1,True
+125969,Plea guilty all counts,PARRAMATTA,ROB,M ,2,2,False,True,False,False,False,2,False,2,True,3,1,True,1,False
+114277,"Vacated, no further proceedings directed",Dubbo,CSA,M ,1,1,False,False,False,True,False,1,False,1,False,11,0,False,1,False
+115015,Verdict NG directed all counts,SYDNEY,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,10,0,False,1,False
+114394,Plea guilty all counts,PARRAMATTA,SEX,S ,1,1,False,True,False,False,False,3,False,1,False,12,0,False,1,True
+104269,Plea guilty some counts only,PARRAMATTA,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+121884,Sentenced(see result note),MOREE,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+104554,NFPall outstandg chgs in matter,BATHURST,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,11,0,False,1,False
+131557,Plea guilty some counts only,NEWCASTLE,THE,S ,1,2,False,True,False,False,False,2,False,1,False,0,1,True,1,False
+125166,Verdict NG all counts,BROKEN HILL,SEX,L ,1,2,False,False,False,False,False,1,False,1,False,13,1,True,1,False
+106996,"Vacated, no further proceedings directed",GRIFFITH,ZZZ,S ,1,1,False,False,False,False,False,1,False,1,False,4,1,True,1,False
+116146,Plea guilty all counts,SYDNEY,ZZZ,M ,1,1,False,True,False,True,False,1,False,4,True,6,0,False,1,False
+116977,Verdict NG all counts,TAREE,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,9,0,False,1,False
+113783,Verdict NG all counts,PORT MACQUARIE,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,2,1,True,1,False
+131908,No Further Proceedings Directed,PENRITH,SEX,M ,1,2,False,False,False,False,False,1,False,1,False,11,0,False,1,False
+110242,NFP all charges - victims wishes,WOLLONGONG,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,1,0,False,1,False
+107881,Plea guilty all counts,EAST MAITLAND,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+129166,Verd. guilty some counts only,TAREE,ASS,L ,1,2,False,True,False,True,False,0,True,1,False,9,0,False,1,True
+121181,No Further Proceedings Directed,WAGGA WAGGA,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,13,1,True,1,False
+119151,Verd. guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,False,False,1,False,2,True,12,2,True,1,False
+110828,Plea guilty some counts only,PARRAMATTA,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,False
+113226,Plea guilty all counts,NEWCASTLE,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,False
+127020,Verdict NG all counts,ALBURY,CSA,M ,1,2,False,False,False,False,False,1,False,1,False,5,0,False,1,False
+109135,Verdict NG all counts,Dubbo,HOM,VL,2,1,False,False,False,False,True,10,False,1,False,43,0,False,1,False
+107838,Plea guilty all counts,WOLLONGONG,SEX,S ,1,1,False,True,False,False,False,1,False,2,True,11,0,False,1,False
+119756,Plea guilty all counts,PARRAMATTA,ROB,M ,1,1,False,True,False,False,False,0,True,1,False,11,0,False,1,False
+114058,Verd.guilty all counts,GOSFORD,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False
+110933,Plea guilty some counts only,SYDNEY,THE,S ,1,1,False,True,False,False,False,2,False,1,False,6,1,True,1,False
+104364,Sentenced(see result note),GOSFORD,THE,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+121371,Verd.guilty all counts,SYDNEY,CSA,S ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,False
+130792,Plea guilty all counts,PENRITH,DAM,S ,1,2,False,True,False,False,False,1,False,2,True,11,1,True,1,False
+105399,Plea guilty all counts,PORT MACQUARIE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+120001,Plea guilty all counts,PARRAMATTA,DRU,M ,1,1,False,True,False,False,False,0,True,2,True,16,0,False,1,False
+127651,Plea guilty all counts,NEWCASTLE,CSA,S ,1,2,False,True,False,True,False,2,False,1,False,3,0,False,1,False
+131564,Verd.guilty all counts,PORT MACQUARIE,SEX,M ,2,2,False,True,False,False,False,1,False,1,False,7,0,False,1,False
+129873,Verd. guilty some counts only,SYDNEY,SEX,S ,1,2,False,True,False,False,False,1,False,1,False,10,0,False,1,False
+124412,Subject deceased,NEWCASTLE,CSA,S ,1,2,False,False,False,False,False,2,False,2,True,5,0,False,1,False
+115365,"Vacated, no further proceedings directed",PARRAMATTA,DRU,L ,1,1,False,False,False,False,False,0,True,1,False,3,0,False,1,False
+116159,Plea guilty all counts,PARRAMATTA,CSA,L ,1,1,False,True,False,False,False,3,False,1,False,6,0,False,1,False
+121547,Plea guilty all counts,BATHURST,THE,S ,1,1,False,True,False,False,False,2,False,1,False,1,1,True,1,False
+106880,Plea guilty some counts only,East Maitland,HOM,S ,2,1,False,True,False,False,True,3,False,1,False,24,0,False,1,True
+128567,Verd. guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,True,False,4,False,1,False,1,0,False,1,False
+100653,Plea guilty all counts,CAMPBELLTOWN,CSA,S ,1,1,False,True,False,False,False,1,False,2,True,8,0,False,1,True
+125565,Sentenced(see result note),SYDNEY,DRU,S ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+111919,Verdict NG directed all counts,SYDNEY,ZZZ,S ,1,1,False,False,False,False,False,0,True,1,False,6,0,False,1,False
+116640,Plea guilty all counts,GOSFORD,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False
+112336,Sentenced(see result note),COFFS HARBOUR,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+111219,Verdict NG all counts,WAGGA WAGGA,CSA,M ,1,1,False,False,False,False,False,1,False,1,False,8,0,False,1,False
+106177,Plea guilty some counts only,LISMORE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,7,0,False,1,True
+112788,Verdict NG all counts,PARRAMATTA,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,7,0,False,1,False
+115919,Sentenced(see result note),LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+115618,Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+116298,Verdict NG all counts,Dubbo,HOM,L ,1,1,False,False,False,False,True,1,False,1,False,33,0,False,1,False
+107935,Sentenced(see result note),PENRITH,ZZZ,L ,1,1,True,True,False,False,False,0,True,1,False,1,0,False,1,True
+118797,Verd. guilty some counts only,Sydney,HOM,L ,2,1,False,True,False,True,True,4,False,1,False,28,0,False,1,False
+123898,Plea guilty all counts,PENRITH,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+114745,Verd.guilty all counts,Sydney,HOM,L ,0,1,False,True,False,False,True,6,False,2,True,99,0,False,1,True
+117740,Verdict NG all counts,SYDNEY,SEX,L ,1,1,True,False,False,False,False,1,False,1,False,9,0,False,1,False
+102243,Plea guilty some counts only,PENRITH,DAM,S ,1,1,False,True,False,False,False,3,False,1,False,4,0,False,1,False
+116766,Plea guilty all counts,COFFS HARBOUR,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,11,1,True,1,False
+129928,Plea guilty some counts only,MOREE,ASS,M ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+130499,Sentenced(see result note),SYDNEY,ZZZ,M ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,True
+116272,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+129223,Plea guilty some counts only,CAMPBELLTOWN,ASS,S ,1,2,False,True,False,True,False,2,False,1,False,2,0,False,1,False
+129408,Plea guilty some counts only,COFFS HARBOUR,DRU,S ,0,3,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+104044,Plea guilty all counts,PARRAMATTA,DRU,S ,2,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+106344,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,10,0,False,1,False
+106467,Verd.guilty all counts,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,7,0,False,1,False
+121995,Verd. guilty some counts only,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+111649,Verd. guilty some counts only,Sydney,HOM,L ,2,1,False,True,False,False,True,0,True,1,False,36,0,False,1,False
+129120,Plea guilty some counts only,WOLLONGONG,ASS,L ,2,2,False,True,False,True,False,2,False,1,False,7,1,True,1,False
+115001,Plea guilty all counts,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,28,0,False,1,False
+117429,Verd.guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False
+119256,Verd. guilty some counts only,CAMPBELLTOWN,CSA,L ,1,1,False,True,False,False,False,2,False,1,False,6,0,False,1,False
+128610,No Further Proceedings Directed,SYDNEY,SEX,L ,2,2,False,False,False,False,False,1,False,1,False,6,0,False,1,False
+128633,"Verdict Not Guilty, Judge Alone",SYDNEY,ASS,S ,1,1,False,False,False,False,False,0,True,1,False,6,1,True,1,False
+111525,Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,3,True,17,1,True,1,False
+113120,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,1,0,False,1,False
+100958,Plea guilty some counts only,CAMPBELLTOWN,ROB,L ,1,1,False,True,False,False,False,9,False,2,True,15,1,True,1,False
+122626,Verdict NG all counts,PENRITH,ASS,L ,1,2,False,False,False,True,False,1,False,1,False,13,0,False,1,False
+121164,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,2,False,1,False,16,0,False,1,False
+122833,No Further Proceedings Directed,SYDNEY,ASS,L ,2,1,False,True,True,False,False,3,False,4,True,10,0,False,1,False
+112732,Verdict NG all counts,NOWRA,CSA,M ,1,1,False,False,False,False,False,2,False,1,False,3,1,True,1,False
+104777,Verd. guilty some counts only,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False
+116370,Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+128693,Verd.guilty all counts,SYDNEY,SEX,L ,1,3,False,True,False,False,False,2,False,1,False,29,0,False,1,False
+124776,Plea guilty some counts only,WOLLONGONG,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+102069,Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,2,True,0,0,False,1,True
+120582,Plea guilty some counts only,SYDNEY,SEX,S ,1,1,False,True,False,True,False,3,False,1,False,6,0,False,1,False
+102383,Plea guilty all counts,WAGGA WAGGA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+106032,Verd.guilty all counts,SYDNEY,FRA,L ,1,1,False,True,False,False,False,0,True,2,True,35,0,False,1,False
+109146,Plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+107312,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+113549,Plea guilty some counts only,SYDNEY,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,10,1,True,1,False
+100420,Plea guilty some counts only,Sydney,HOM,S ,1,1,False,True,False,False,True,3,False,1,False,50,0,False,1,False
+121473,Verd.guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,11,0,False,1,False
+111870,Verdict NG directed all counts,PARRAMATTA,CUL,L ,1,1,False,False,False,False,True,1,False,1,False,12,0,False,1,False
+103538,Plea guilty some counts only,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+127221,Verd.guilty all counts,PARRAMATTA,CSA,M ,1,3,False,True,False,False,False,1,False,1,False,7,0,False,1,False
+122073,Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,2,True,12,0,False,1,True
+121625,Sentenced(see result note),CAMPBELLTOWN,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,0,1,True,1,False
+113286,Verdict NG all counts,SYDNEY,ASS,L ,1,1,False,False,False,True,False,1,False,1,False,20,0,False,1,False
+129369,Plea guilty all counts,PARRAMATTA,CSA,S ,1,3,False,True,False,True,False,1,False,1,False,4,0,False,1,False
+106217,Verdict NG all counts,ORANGE,DRU,M ,1,1,False,False,False,False,False,0,True,1,False,12,0,False,1,False
+114055,Verdict NG all counts,GOSFORD,ROB,L ,1,1,False,False,False,False,False,1,False,1,False,8,0,False,1,False
+111001,Verd.guilty some counts only - Judge alone,GOSFORD,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,16,0,False,1,False
+106453,Plea guilty all counts,SYDNEY,DAM,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False
+112689,NFPall outstandg chgs in matter,COFFS HARBOUR,SEX,L ,1,1,False,False,False,False,False,1,False,1,False,5,1,True,1,False
+109145,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,False
+112605,Plea guilty all counts,TAMWORTH,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False
+114447,Plea guilty some counts only,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,20,0,False,1,False
+131875,Verd.guilty all counts,SYDNEY,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+126740,Sentenced(see result note),SYDNEY,SEX,VL,2,2,False,True,False,True,False,1,False,1,False,8,0,False,1,False
+118365,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,10,0,False,1,True
+125828,Verd. guilty some counts only,PARRAMATTA,CSA,L ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,True
+112465,Plea guilty all counts,WOLLONGONG,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+105426,Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+111768,"Vacated, no further proceedings directed",SYDNEY,ROB,S ,1,1,False,False,False,False,False,1,False,1,False,4,0,False,1,False
+127061,Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,2,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+106711,Plea guilty all counts,GOSFORD,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+109784,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,True,False,2,False,2,True,10,0,False,1,False
+121819,Plea guilty all counts,LISMORE,DAM,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+105221,Plea guilty all counts,PENRITH,ASS,S ,0,1,False,True,False,False,False,1,False,1,False,7,0,False,1,True
+120658,Subject deceased,SYDNEY,CSA,S ,1,1,False,False,False,False,False,5,False,1,False,3,0,False,1,False
+126699,Verd. guilty some counts only,PARRAMATTA,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True
+131587,Plea guilty all counts,PARRAMATTA,DRU,L ,2,3,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+102332,Plea guilty all counts,PARRAMATTA,THE,S ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,True
+119307,Plea guilty some counts only,CAMPBELLTOWN,SEX,M ,1,1,False,True,False,True,False,0,True,1,False,5,0,False,1,False
+115578,"Vacated, no further proceedings directed",SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,0,0,False,1,False
+107463,Plea guilty all counts,SYDNEY,ROB,M ,2,1,False,True,False,False,False,0,True,1,False,42,0,False,1,False
+106688,Plea guilty all counts,PARRAMATTA,THE,M ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+120579,Verd.guilty all counts,LISMORE,ASS,L ,1,1,False,True,False,False,False,4,False,1,False,7,1,True,1,False
+110409,Plea guilty some counts only,SYDNEY,ZZZ,M ,2,1,False,True,False,False,False,0,True,2,True,63,0,False,1,False
+122266,Plea guilty all counts,GOSFORD,DAM,S ,1,1,False,True,False,True,False,1,False,1,False,11,0,False,1,False
+113225,NFP all outstanding charges  - victims wishes,LISMORE,ZZZ,S ,1,1,False,False,False,True,False,1,False,1,False,5,1,True,1,False
+100859,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,13,0,False,1,False
+113348,Plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,1,1,True,1,False
+127982,Plea guilty some counts only,SYDNEY,CUL,S ,1,3,False,True,False,False,True,3,False,1,False,9,0,False,1,False
+108531,Plea guilty some counts only,SYDNEY,ASS,M ,1,1,False,True,False,True,False,1,False,1,False,7,1,True,1,False
+105197,Plea guilty all counts,PENRITH,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+122775,Verd.guilty all counts,Wagga Wagga,HOM,L ,1,1,False,True,False,False,True,6,False,1,False,35,0,False,1,True
+108795,Plea guilty some counts only,SYDNEY,ASS,M ,1,1,False,True,False,False,False,0,True,1,False,10,0,False,1,False
+101796,Verdict NG all counts,SYDNEY,SEX,M ,1,1,False,False,False,False,False,1,False,1,False,8,0,False,1,False
+110311,Plea guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,9,0,False,1,False
+126168,Verd.guilty all counts,NEWCASTLE,ASS,M ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,True
+127476,Verd. guilty some counts only,NEWCASTLE,ASS,L ,1,2,False,True,False,False,False,1,False,3,True,6,1,True,1,False
+121998,Verd.guilty all counts,PARRAMATTA,CSA,L ,1,1,False,True,False,True,False,1,False,1,False,2,0,False,1,False
+118292,Verd.guilty all counts - Judge alone,PARRAMATTA,ASS,L ,1,1,True,True,False,False,False,0,True,1,False,16,0,False,1,False
+123206,No Further Proceedings Directed,PENRITH,ASS,S ,1,1,False,False,False,False,False,1,False,1,False,5,1,True,1,False
+129105,Verdict NG all counts,WAGGA WAGGA,CSA,L ,1,3,False,False,False,False,False,1,False,1,False,4,0,False,1,False
+111587,Verd.guilty all counts,WOLLONGONG,CSA,L ,1,1,False,True,False,False,False,2,False,1,False,3,0,False,1,True
+108277,NFPall outstandg chgs in matter,GOSFORD,CSA,S ,1,1,False,False,False,True,False,1,False,2,True,8,1,True,1,False
+123478,No Further Proceedings Directed,SYDNEY,SEX,M ,1,2,False,False,False,False,False,1,False,1,False,9,0,False,1,False
+111108,Verdict NG all counts,SYDNEY,CSA,L ,1,1,False,False,False,False,False,1,False,1,False,4,0,False,1,False
+117349,Plea guilty some counts only,LISMORE,CSA,L ,1,1,False,True,False,False,False,4,False,1,False,10,0,False,1,False
+122990,Verdict NG all counts,NEWCASTLE,CSA,L ,1,1,False,False,False,False,False,2,False,1,False,12,0,False,1,False
+116067,Verd. guilty some counts only,PARRAMATTA,DRU,M ,1,1,False,True,False,False,False,0,True,8,True,12,1,True,1,False
+114642,Verdict NG all counts,NEWCASTLE,ASS,M ,1,1,False,False,False,False,False,1,False,1,False,6,1,True,1,False
+117136,"Verdict Not Guilty, Judge Alone",SYDNEY,ROB,L ,1,1,False,True,False,False,False,0,True,1,False,18,0,False,1,False
+102651,Sentenced(see result note),SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False
+101575,Verdict NG directed all counts,BEGA,SEX,S ,1,1,True,False,False,False,False,1,False,2,True,12,1,True,1,False
+103236,Verdict NG all counts,CAMPBELLTOWN,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,20,0,False,1,False
+114866,Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+118302,Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False
+117370,Sentenced(see result note),SYDNEY,ZZZ,VL,1,1,False,True,False,False,False,0,True,1,False,47,0,False,1,False
+101521,Plea guilty all counts,PENRITH,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,True
+130494,Plea guilty all counts,PARRAMATTA,CSA,S ,1,3,False,True,False,False,False,3,False,1,False,0,0,False,1,False
+127491,Plea guilty some counts only,LISMORE,ASS,L ,2,3,False,True,False,False,False,2,False,2,True,6,0,False,1,False
+124827,No Further Proceedings Directed,CAMPBELLTOWN,CUL,L ,1,2,False,True,False,False,True,2,False,1,False,4,0,False,1,False
+102781,Plea guilty some counts only,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False
+109649,Verd.guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,False,False,0,True,1,False,40,0,False,1,False
+127237,Sentenced(see result note),PENRITH,ZZZ,S ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+120042,No Further Proceedings Directed,SYDNEY,CSA,S ,1,1,False,False,False,True,False,0,True,1,False,6,0,False,1,False
+105741,Verdict NG all counts,ORANGE,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,7,0,False,1,False
+111791,Plea guilty some counts only,PENRITH,ASS,S ,0,1,False,True,False,False,False,1,False,1,False,10,0,False,1,False
+110495,Verd. guilty some counts only,PARRAMATTA,CSA,L ,0,1,False,True,False,False,False,2,False,1,False,11,0,False,1,False
+127351,Verdict NG all counts,Dubbo,ZZZ,L ,1,1,False,False,False,False,False,2,False,1,False,26,1,True,1,False
+114036,"Verdict Not Guilty, Judge Alone",Coffs Harbour,HOM,L ,2,1,False,False,False,False,True,2,False,1,False,41,0,False,1,False
+124444,Verd. guilty some counts only,NOWRA,ZZZ,M ,1,1,False,True,False,False,False,1,False,2,True,5,1,True,1,False
+124984,Plea guilty some counts only,SYDNEY,CSA,M ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False
+108700,Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False
+108993,"Vacated, no further proceedings directed",NEWCASTLE,THE,S ,1,1,False,False,False,False,False,0,True,1,False,3,1,True,1,False
+117756,Verd.guilty all counts,SYDNEY,THE,L ,0,1,False,True,False,False,False,0,True,2,True,11,2,True,1,True
+115353,Sentenced(see result note),PARRAMATTA,ZZZ,L ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+122473,Verd. guilty some counts only,NEWCASTLE,ASS,L ,1,2,False,True,False,False,False,1,False,1,False,7,0,False,1,False
+126418,No Further Proceedings Directed,PARRAMATTA,ASS,L ,1,3,False,False,False,True,False,5,False,2,True,8,0,False,1,False
+113171,Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,9,0,False,1,False
+119014,Verd.guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,False
+101955,Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,22,0,False,1,False
+111356,Verdict NG - mental illness,SYDNEY,CSA,L ,1,1,True,True,False,False,False,9,False,1,False,22,0,False,1,True
+103510,Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False
+128392,Plea guilty all counts,PARRAMATTA,THE,M ,1,1,False,True,False,True,False,2,False,1,False,0,0,False,1,False
+110271,Plea guilty some counts only,PARRAMATTA,ROB,S ,0,1,False,True,False,False,False,1,False,1,False,6,1,True,1,False
+131673,No Further Proceedings Directed,SYDNEY,SEX,S ,1,1,False,False,False,True,False,1,False,1,False,4,0,False,1,False
+116022,Plea guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False
+112380,"Verdict Not Guilty, Judge Alone",Sydney,HOM,S ,2,1,False,False,False,True,True,2,False,1,False,0,0,False,1,False
+114429,Plea guilty some counts only,Sydney,HOM,S ,1,2,False,True,False,False,True,2,False,1,False,36,0,False,1,True
+113389,Verdict NG - mental illness,PARRAMATTA,ASS,M ,1,1,False,False,False,False,False,1,False,1,False,7,0,False,1,False
+115605,Verd.guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,0,True,1,False,12,0,False,1,False
+122508,Plea guilty some counts only,NEWCASTLE,ASS,M ,1,1,False,True,False,True,False,1,False,1,False,12,0,False,1,False
+103205,Plea guilty some counts only,SYDNEY,ASS,S ,1,1,False,True,False,False,False,2,False,2,True,22,1,True,1,False
+108076,Plea guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,0,True,1,False,10,0,False,1,True
+112078,Plea guilty all counts,PARRAMATTA,DRU,S ,0,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False
+106614,Plea guilty some counts only,PORT MACQUARIE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False
+111457,Plea guilty all counts,GRAFTON,ASS,M ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False
+104441,Plea guilty all counts,WOLLONGONG,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False
+101805,Plea guilty all counts,NEWCASTLE,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,False
+108106,Plea guilty all counts,NEWCASTLE,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False
+129266,"Verdict Not Guilty, Judge Alone",SYDNEY,THE,VL,4,4,False,False,False,True,False,3,False,1,False,6,0,False,1,False
+130093,Verdict NG all counts,CAMPBELLTOWN,THE,S ,1,1,False,False,False,False,False,2,False,1,False,4,0,False,1,False
+115895,Plea guilty all counts,TAREE,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False
+125200,Plea guilty all counts,SYDNEY,SEX,L ,1,3,False,True,False,False,False,1,False,1,False,20,0,False,1,False
+121812,Plea guilty some counts only,MOREE,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,4,0,False,1,False
+123255,Verdict NG all counts,CAMPBELLTOWN,ROB,M ,1,1,False,False,False,False,False,1,False,1,False,7,0,False,1,False
+123530,Plea guilty some counts only,SYDNEY,CSA,S ,1,1,False,True,False,True,False,1,False,1,False,7,0,False,1,False
+116756,"Verdict Not Guilty, Judge Alone",ALBURY,CSA,M ,1,1,False,True,False,False,False,2,False,2,True,16,0,False,1,False
+128264,Plea guilty all counts,ALBURY,ASS,S ,2,3,False,True,False,True,False,4,False,1,False,20,0,False,1,False
+129702,Plea guilty some counts only,SYDNEY,ASS,L ,2,2,False,True,False,False,False,0,True,2,True,11,1,True,1,False
+114555,Verdict NG all counts,SYDNEY,SEX,L ,0,1,False,False,False,True,False,1,False,1,False,10,0,False,1,False
+128118,"Vacated, no further proceedings directed",SYDNEY,ASS,S ,0,2,False,False,False,True,False,1,False,1,False,4,0,False,1,False
+100460,Plea guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,3,False,1,False,27,0,False,1,False
+113586,NFP all oustanding charges in matter,SYDNEY,CSA,L ,1,1,False,False,False,False,False,0,True,1,False,4,0,False,1,False
+111517,Plea guilty all counts,WOLLONGONG,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False
+104899,Verdict NG all counts,BOURKE,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,10,1,True,1,False
+105282,NFPall outstandg chgs in matter,PORT MACQUARIE,CSA,S ,1,1,False,False,False,False,False,1,False,1,False,6,0,False,1,False
+126762,Verd.guilty some counts only - Judge alone,CAMPBELLTOWN,SEX,L ,1,3,False,True,False,True,False,1,False,1,False,13,0,False,1,False
+112124,Verdict NG directed all counts,Dubbo,SEX,S ,1,1,False,False,False,False,False,1,False,1,False,6,0,False,1,False
+104324,Plea guilty all counts,EAST MAITLAND,THE,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False
+112951,Verd.guilty all counts,Sydney,HOM,VL,2,1,False,True,False,False,True,1,False,1,False,131,0,False,1,False
+129701,Verd. guilty some counts only,SYDNEY,CSA,L ,1,3,False,True,False,False,False,1,False,1,False,17,0,False,1,False
+104820,Plea guilty all counts,SYDNEY,DRU,S ,0,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False
+110651,NFPall outstandg chgs in matter,CAMPBELLTOWN,SEX,L ,1,1,False,False,False,False,False,2,False,2,True,8,0,False,1,False
+128154,"Verdict Not Guilty, Judge Alone",PORT MACQUARIE,ASS,M ,1,2,False,False,False,False,False,1,False,1,False,2,1,True,1,False
+131846,Plea guilty some counts only,PARRAMATTA,CSA,M ,2,3,False,True,False,True,False,1,False,1,False,12,0,False,1,False
+130772,Verdict NG all counts,SYDNEY,SEX,S ,1,2,False,False,False,True,False,1,False,1,False,10,0,False,1,False
+104039,Plea guilty all counts,CAMPBELLTOWN,CUL,S ,1,1,False,True,False,False,True,3,False,2,True,0,0,False,1,False
+111309,Verdict NG all counts,SYDNEY,ROB,S ,1,1,False,False,False,False,False,4,False,1,False,17,1,True,1,False
+111122,Plea guilty some counts only,Dubbo,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,7,1,True,1,False
+100705,Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,3,False,1,False,11,0,False,1,True
+109212,Sentenced(see result note),Wagga Wagga,HOM,S ,1,1,False,True,False,True,True,2,False,1,False,12,1,True,1,False
+127089,Verdict NG - mental illness,PARRAMATTA,DAM,S ,2,3,True,False,False,False,False,1,False,1,False,8,0,False,1,False

@@ -1,0 +1,711 @@
+court_outcome,court_suburb,charge,case_size,case_weighting,case_complexity,is_special_interest,is_guilty,is_anti_corruption,is_domestic_violence,has_victim_death,no_of_victims,is_victimless,no_of_subjects,has_multiple_accused,no_of_witnesses,first_nation_subjects,has_first_nation_subjects,case_count,is_case_appealed,synthetic_case_id,court_outcome_grouped
+Plea guilty all counts,CAMPBELLTOWN,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False,9000591,plea_guilty
+Plea guilty some counts only,SYDNEY,DRU,S ,2,3,False,True,False,False,False,0,True,2,True,3,0,False,1,False,9000866,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,2,True,12,0,False,1,True,9000482,verdict_guilty
+Verd.guilty all counts - Judge alone,SYDNEY,ZZZ,S ,1,1,False,True,False,False,True,3,False,2,True,17,0,False,1,False,9000429,judge_alone_verdict
+Plea guilty some counts only,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000928,plea_guilty
+Plea guilty all counts,ALBURY,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000760,plea_guilty
+Plea guilty all counts,PARRAMATTA,CSA,M ,1,1,False,True,False,False,False,2,False,1,False,12,0,False,1,False,9000623,plea_guilty
+Verd.guilty all counts,SYDNEY,SEX,L ,1,1,False,True,False,False,False,2,False,1,False,7,0,False,1,True,9000235,verdict_guilty
+Verd.guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000735,verdict_guilty
+Plea guilty all counts,LISMORE,ASS,S ,1,1,False,True,False,False,False,0,True,2,True,6,0,False,1,False,9000093,plea_guilty
+Plea guilty some counts only,Dubbo,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,15,1,True,1,False,9000607,plea_guilty
+Plea guilty all counts,ALBURY,DRU,S ,2,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000091,plea_guilty
+Plea guilty some counts only,PENRITH,ASS,S ,0,1,False,True,False,True,False,1,False,1,False,7,1,True,1,False,9000373,plea_guilty
+plea guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,0,True,1,False,12,0,False,1,False,9000702,plea_guilty
+Verd.guilty all counts,Newcastle,HOM,L ,1,1,False,True,False,False,True,6,False,1,False,18,0,False,1,True,9000574,verdict_guilty
+Verd. guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,True,False,1,False,1,False,9,0,False,1,True,9000260,verdict_guilty
+verd.guilty all counts,SYDNEY,THE,S ,1,1,True,True,False,False,False,1,False,1,False,4,0,False,1,False,9000657,verdict_guilty
+Plea guilty all counts,SYDNEY,FRA,L ,3,1,True,True,False,False,False,9,False,1,False,52,0,False,1,True,9000370,plea_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000150,plea_guilty
+Plea guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000555,plea_guilty
+Verd.guilty all counts,SYDNEY,ASS,L ,1,2,False,True,False,True,False,2,False,1,False,7,1,True,1,False,9000783,verdict_guilty
+Verd.guilty all counts - Judge alone,SYDNEY,CSA,L ,2,2,False,True,False,True,False,1,False,1,False,9,0,False,1,False,9000914,judge_alone_verdict
+Plea guilty all counts,BEGA,ZZZ,S ,1,1,False,True,False,False,False,1,False,1,False,8,1,True,1,False,9000245,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,0,True,2,True,14,0,False,1,False,9000180,plea_guilty
+Plea guilty all counts,PENRITH,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,False,9000108,plea_guilty
+Plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,True,9000285,plea_guilty
+Plea guilty all counts,GOSFORD,THE,S ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False,9000793,plea_guilty
+plea guilty all counts,SYDNEY,FRA,M ,1,1,False,True,False,False,False,0,True,1,False,18,0,False,1,False,9000001,plea_guilty
+Plea guilty some counts only,SYDNEY,THE,S ,1,2,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000904,plea_guilty
+Verd. guilty some counts only,Sydney,ASS,S ,2,4,False,True,False,False,True,5,False,6,True,47,0,False,1,False,9000603,verdict_guilty
+Verd.guilty all counts - Judge alone,SYDNEY,ZZZ,M ,1,2,False,True,False,False,False,0,True,2,True,9,0,False,1,False,9000682,judge_alone_verdict
+Plea guilty some counts only,GOULBURN,THE,S ,1,1,False,True,False,False,False,0,True,1,False,16,0,False,1,False,9000443,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000659,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,L ,0,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000214,verdict_guilty
+plea guilty all counts,Dubbo,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False,9000594,plea_guilty
+Verd. guilty some counts only,PENRITH,CSA,L ,0,1,False,True,False,False,False,1,False,1,False,8,1,True,1,False,9000071,verdict_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False,9000667,plea_guilty
+Verd.guilty all counts,CAMPBELLTOWN,CSA,S ,2,3,False,True,False,False,False,2,False,1,False,5,0,False,1,False,9000951,verdict_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000149,plea_guilty
+Plea guilty all counts,NEWCASTLE,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,55,0,False,1,False,9000588,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,False,9000395,plea_guilty
+Plea guilty all counts,PENRITH,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,6,1,True,1,False,9000092,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,L ,1,2,False,True,False,True,False,1,False,2,True,13,0,False,1,False,9000794,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,True,9000192,plea_guilty
+Plea guilty all counts,WOLLONGONG,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000142,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,2,2,False,True,False,False,False,0,True,2,True,6,0,False,1,False,9000950,plea_guilty
+Plea guilty all counts,LISMORE,CSA,M ,2,3,False,True,False,True,False,2,False,1,False,6,0,False,1,False,9000886,plea_guilty
+Verd.guilty all counts,PARRAMATTA,CSA,L ,1,1,False,True,False,False,False,3,False,1,False,11,1,True,1,True,9000403,verdict_guilty
+Verd. guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000900,verdict_guilty
+Plea guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False,9000375,plea_guilty
+Plea guilty some counts only,SYDNEY,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False,9000615,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,True,9000348,plea_guilty
+Plea guilty all counts,COFFS HARBOUR,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False,9000230,plea_guilty
+Verd.guilty all counts,Sydney,HOM,L ,4,1,True,True,False,False,True,3,False,2,True,98,1,True,1,False,9000651,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,1,False,1,False,7,0,False,1,False,9000519,plea_guilty
+Verd.guilty all counts - Judge alone,PARRAMATTA,CSA,L ,2,1,False,True,False,False,False,2,False,1,False,3,0,False,1,True,9000444,judge_alone_verdict
+Plea guilty all counts,GOSFORD,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,10,1,True,1,False,9000511,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True,9000301,verdict_guilty
+Verd.guilty all counts,PARRAMATTA,SEX,L ,1,1,False,True,False,True,False,1,False,1,False,8,0,False,1,False,9000622,verdict_guilty
+Plea guilty all counts,SYDNEY,THE,L ,1,1,False,True,False,False,False,1,False,2,True,1,1,True,1,True,9000652,plea_guilty
+Verd. guilty some counts only,SYDNEY,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,5,1,True,1,False,9000949,verdict_guilty
+Verd.guilty all counts,CAMPBELLTOWN,THE,L ,1,2,False,True,False,False,False,3,False,1,False,43,1,True,1,False,9000773,verdict_guilty
+plea guilty all counts,WAGGA WAGGA,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,0,1,True,1,False,9000557,plea_guilty
+Plea guilty all counts,PARRAMATTA,ZZZ,M ,1,1,False,True,False,False,False,2,False,3,True,25,0,False,1,False,9000340,plea_guilty
+Plea guilty some counts only,TAMWORTH,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False,9000968,plea_guilty
+Verd. guilty some counts only,NEWCASTLE,CSA,L ,1,2,False,True,False,False,False,3,False,1,False,23,0,False,1,True,9000863,verdict_guilty
+Plea guilty all counts,PENRITH,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000695,plea_guilty
+Plea guilty all counts,PARRAMATTA,SEX,S ,2,3,False,True,False,False,False,1,False,1,False,9,0,False,1,False,9000761,plea_guilty
+Plea guilty all counts,SYDNEY,CUL,S ,1,1,False,True,False,False,False,1,False,1,False,14,0,False,1,False,9000087,plea_guilty
+Plea guilty all counts,GRAFTON,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,9,0,False,1,False,9000590,plea_guilty
+Plea guilty all counts,WOLLONGONG,ASS,S ,1,1,False,True,False,False,False,2,False,2,True,3,1,True,1,False,9000412,plea_guilty
+Plea guilty all counts,COONAMBLE,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,11,1,True,1,False,9000331,plea_guilty
+Plea guilty some counts only,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,13,0,False,1,False,9000283,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,M ,1,3,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000730,verdict_guilty
+Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000751,plea_guilty
+Plea guilty some counts only,NEWCASTLE,ASS,S ,1,2,False,True,False,False,False,1,False,3,True,3,1,True,1,False,9000829,plea_guilty
+Verd.guilty all counts,SYDNEY,CUL,L ,1,1,False,True,False,False,True,4,False,1,False,18,0,False,1,True,9000486,verdict_guilty
+Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,1,False,2,True,6,0,False,1,False,9000074,plea_guilty
+Verd. guilty some counts only,CAMPBELLTOWN,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,7,0,False,1,False,9000385,verdict_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,7,0,False,1,False,9000306,plea_guilty
+Verd.guilty all counts - Judge alone,SYDNEY,ASS,M ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000569,judge_alone_verdict
+Plea guilty some counts only,Sydney,HOM,EL,3,5,False,True,False,False,True,2,False,1,False,67,0,False,1,False,9000982,plea_guilty
+Plea guilty all counts,WOLLONGONG,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,3,1,True,1,False,9000713,plea_guilty
+Plea guilty some counts only,NEWCASTLE,CSA,S ,1,2,False,True,False,True,False,2,False,1,False,0,1,True,1,False,9000895,plea_guilty
+Plea guilty some counts only,SYDNEY,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False,9000170,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000211,verdict_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,19,0,False,1,False,9000275,plea_guilty
+Plea guilty all counts,PENRITH,THE,S ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000138,plea_guilty
+Plea guilty some counts only,SYDNEY,THE,S ,1,2,False,True,False,True,False,2,False,1,False,1,0,False,1,False,9000975,plea_guilty
+Plea guilty all counts,TAMWORTH,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False,9000073,plea_guilty
+Plea guilty some counts only,SYDNEY,ASS,L ,0,1,False,True,False,False,False,1,False,1,False,11,1,True,1,False,9000277,plea_guilty
+plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,1,0,False,1,False,9000391,plea_guilty
+Plea guilty all counts,SYDNEY,SEX,S ,1,2,False,True,False,True,False,1,False,1,False,5,1,True,1,False,9000759,plea_guilty
+Plea guilty some counts only,BEGA,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,8,0,False,1,False,9000045,plea_guilty
+Plea guilty some counts only,LISMORE,ASS,M ,1,1,False,True,False,False,False,2,False,2,True,1,0,False,1,False,9000728,plea_guilty
+Plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000130,plea_guilty
+Plea guilty all counts,WOLLONGONG,ASS,M ,1,1,False,True,False,False,False,4,False,1,False,6,1,True,1,False,9000632,plea_guilty
+Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,True,False,False,0,True,1,False,0,1,True,1,False,9000784,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000389,plea_guilty
+plea guilty all counts,SYDNEY,ASS,M ,1,1,False,True,False,False,True,1,False,1,False,8,1,True,1,False,9000205,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,3,True,4,0,False,1,False,9000534,verdict_guilty
+verd.guilty all counts,TAMWORTH,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,1,0,False,1,False,9000902,verdict_guilty
+Plea guilty all counts,SYDNEY,FRA,S ,1,1,False,True,False,False,False,0,True,1,False,15,0,False,1,False,9000099,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000136,plea_guilty
+Plea guilty some counts only,SYDNEY,ROB,L ,1,3,False,True,False,False,False,0,True,1,False,21,0,False,1,False,9000820,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False,9000467,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,6,0,False,1,False,9000095,plea_guilty
+Plea guilty all counts,GOSFORD,SEX,S ,1,2,False,True,False,True,False,1,False,1,False,13,0,False,1,True,9000859,plea_guilty
+plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000570,plea_guilty
+plea guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,False,9000641,plea_guilty
+Plea guilty some counts only,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False,9000338,plea_guilty
+Plea guilty some counts only,EAST MAITLAND,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000282,plea_guilty
+Verd.guilty all counts,Sydney,HOM,VL,2,3,False,True,False,True,True,1,False,1,False,52,1,True,1,False,9000654,verdict_guilty
+Verd.guilty some counts only - Judge alone,ORANGE,ASS,S ,1,2,False,True,False,False,False,1,False,1,False,6,1,True,1,False,9000835,judge_alone_verdict
+Verd.guilty all counts,PARRAMATTA,CUL,L ,2,1,False,True,False,False,True,2,False,1,False,22,0,False,1,True,9000355,verdict_guilty
+Plea guilty all counts,WOLLONGONG,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False,9000196,plea_guilty
+Plea guilty some counts only,TAREE,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,9,1,True,1,False,9000299,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000455,plea_guilty
+Verd. guilty some counts only,PENRITH,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True,9000051,verdict_guilty
+Verd. guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,True,False,1,False,2,True,10,0,False,1,False,9000280,verdict_guilty
+Plea guilty all counts,COFFS HARBOUR,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000006,plea_guilty
+Plea guilty all counts,PENRITH,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,17,1,True,1,False,9000140,plea_guilty
+Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,0,True,1,False,23,0,False,1,False,9000399,verdict_guilty
+Plea guilty all counts,PENRITH,DAM,L ,0,1,False,True,False,False,False,1,False,1,False,11,0,False,1,False,9000174,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,2,False,True,False,False,False,0,True,2,True,6,0,False,1,False,9000884,plea_guilty
+Plea guilty all counts,BEGA,THE,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000002,plea_guilty
+Plea guilty all counts,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000508,plea_guilty
+Plea guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000175,plea_guilty
+Plea guilty all counts,WOLLONGONG,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,5,1,True,1,False,9000430,plea_guilty
+Plea guilty some counts only,BROKEN HILL,THE,S ,1,1,False,True,False,False,False,2,False,1,False,2,1,True,1,False,9000075,plea_guilty
+Verd.guilty all counts,SYDNEY,DAM,VL,2,3,False,True,False,False,False,1,False,1,False,26,0,False,1,True,9000656,verdict_guilty
+plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000353,plea_guilty
+Verd. guilty some counts only,PARRAMATTA,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000718,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000219,plea_guilty
+Plea guilty all counts,SYDNEY,SEX,S ,2,2,False,True,False,True,False,1,False,1,False,6,0,False,1,False,9000942,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,ROB,M ,1,3,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000779,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,3,True,11,0,False,1,True,9000388,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ZZZ,S ,3,3,False,True,False,False,False,0,True,4,True,20,0,False,1,True,9000844,plea_guilty
+Plea guilty all counts,LISMORE,CUL,S ,1,1,False,True,False,False,True,1,False,1,False,19,1,True,1,False,9000010,plea_guilty
+Verd.guilty some counts only - Judge alone,SYDNEY,CSA,L ,1,2,False,True,False,True,False,6,False,1,False,12,0,False,1,False,9000933,judge_alone_verdict
+Plea guilty some counts only,SYDNEY,CSA,L ,1,2,False,True,False,True,False,2,False,1,False,11,1,True,1,False,9000893,plea_guilty
+Plea guilty all counts,PORT MACQUARIE,THE,S ,1,1,False,True,False,False,False,1,False,2,True,3,2,True,1,False,9000585,plea_guilty
+Plea guilty some counts only,ORANGE,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000153,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,2,False,1,False,5,0,False,1,False,9000642,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000954,plea_guilty
+verd.guilty all counts,TAREE,CSA,S ,1,1,False,True,False,False,False,2,False,2,True,7,0,False,1,False,9000672,verdict_guilty
+Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000466,plea_guilty
+Plea guilty all counts,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000583,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000719,plea_guilty
+Verd.guilty all counts,PARRAMATTA,CSA,L ,1,1,False,True,False,True,False,1,False,1,False,4,0,False,1,True,9000339,verdict_guilty
+Plea guilty some counts only,SYDNEY,ROB,S ,1,1,False,True,False,False,False,4,False,2,True,51,2,True,1,False,9000587,plea_guilty
+Plea guilty some counts only,PENRITH,SEX,S ,0,1,False,True,False,False,False,1,False,1,False,12,0,False,1,True,9000350,plea_guilty
+Plea guilty all counts,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000745,plea_guilty
+Plea guilty all counts,LISMORE,ZZZ,S ,1,1,False,True,False,True,False,1,False,1,False,4,0,False,1,False,9000334,plea_guilty
+Plea guilty all counts,WAGGA WAGGA,CUL,S ,1,1,False,True,False,False,True,2,False,1,False,13,1,True,1,False,9000708,plea_guilty
+Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000261,plea_guilty
+Plea guilty some counts only,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000330,plea_guilty
+Plea guilty some counts only,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,9,0,False,1,False,9000421,plea_guilty
+Plea guilty all counts,EAST MAITLAND,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,3,1,True,1,False,9000394,plea_guilty
+Plea guilty some counts only,PARRAMATTA,CSA,S ,0,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False,9000542,plea_guilty
+Verd. guilty some counts only,SYDNEY,SEX,VL,1,3,False,True,False,False,False,3,False,1,False,33,0,False,1,False,9000842,verdict_guilty
+Verd.guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,3,False,3,True,80,0,False,1,True,9000004,verdict_guilty
+Verd. guilty some counts only,PARRAMATTA,SEX,L ,1,2,False,True,False,False,False,1,False,1,False,12,0,False,1,False,9000749,verdict_guilty
+Verd.guilty all counts,LISMORE,CSA,L ,2,3,False,True,False,True,False,2,False,1,False,6,1,True,1,True,9000917,verdict_guilty
+Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,4,True,25,0,False,1,False,9000161,plea_guilty
+Verd.guilty all counts,PARRAMATTA,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,True,9000870,verdict_guilty
+Plea guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000362,plea_guilty
+Plea guilty some counts only,COFFS HARBOUR,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000631,plea_guilty
+Verd. guilty some counts only,Newcastle,HOM,L ,2,4,False,True,False,False,True,1,False,1,False,52,1,True,1,False,9000857,verdict_guilty
+Plea guilty some counts only,Sydney,HOM,S ,1,1,False,True,False,False,True,2,False,2,True,50,0,False,1,False,9000427,plea_guilty
+Plea guilty some counts only,GRIFFITH,ZZZ,L ,1,1,False,True,False,False,False,8,False,4,True,7,1,True,1,False,9000120,plea_guilty
+Verd.guilty all counts,Sydney,HOM,L ,1,1,False,True,False,False,True,3,False,1,False,25,0,False,1,True,9000025,verdict_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000668,plea_guilty
+Verd. guilty some counts only,SYDNEY,ROB,L ,2,3,False,True,False,False,False,3,False,1,False,19,0,False,1,False,9000817,verdict_guilty
+Plea guilty all counts,SYDNEY,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,False,9000501,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000564,plea_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,27,0,False,1,False,9000034,plea_guilty
+Plea guilty some counts only,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,1,True,1,False,9000515,plea_guilty
+Plea guilty some counts only,GOULBURN,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000746,plea_guilty
+Verd. guilty some counts only,SYDNEY,CUL,S ,1,1,False,True,False,False,True,10,False,1,False,20,0,False,1,False,9000422,verdict_guilty
+Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,3,True,0,0,False,1,False,9000468,plea_guilty
+Plea guilty all counts,GOSFORD,THE,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False,9000113,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,VL,2,1,False,True,False,False,False,1,False,1,False,33,0,False,1,False,9000200,verdict_guilty
+Verd.guilty all counts,SYDNEY,THE,L ,2,2,False,True,False,False,False,1,False,1,False,17,0,False,1,False,9000888,verdict_guilty
+Verd.guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,True,9000874,verdict_guilty
+Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,True,False,1,False,2,True,9,0,False,1,False,9000627,verdict_guilty
+Plea guilty all counts,WOLLONGONG,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,True,9000082,plea_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False,9000446,plea_guilty
+Plea guilty some counts only,NEWCASTLE,CUL,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000621,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,True,9000103,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000114,plea_guilty
+verd.guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,3,False,4,True,0,4,True,1,False,9000250,verdict_guilty
+Verd. guilty some counts only,PARRAMATTA,CSA,L ,1,1,False,True,False,True,False,2,False,1,False,12,0,False,1,False,9000929,verdict_guilty
+plea guilty all counts,CAMPBELLTOWN,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False,9000295,plea_guilty
+Verd.guilty all counts,TAREE,DAM,M ,1,1,False,True,False,False,False,0,True,1,False,5,1,True,1,False,9000710,verdict_guilty
+Plea guilty some counts only,CAMPBELLTOWN,ZZZ,M ,1,1,False,True,False,False,False,2,False,2,True,12,0,False,1,False,9000769,plea_guilty
+Plea guilty some counts only,SYDNEY,ROB,S ,1,2,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000926,plea_guilty
+Plea guilty all counts,TAMWORTH,ROB,S ,1,1,False,True,False,False,False,0,True,2,True,0,0,False,1,False,9000414,plea_guilty
+Plea guilty some counts only,SYDNEY,ROB,S ,1,1,True,True,False,False,False,1,False,4,True,15,0,False,1,False,9000160,plea_guilty
+Plea guilty some counts only,PARRAMATTA,ROB,M ,1,1,False,True,False,False,False,12,False,1,False,6,0,False,1,False,9000172,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000738,plea_guilty
+Plea guilty all counts,KATOOMBA,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,9,0,False,1,False,9000070,plea_guilty
+Plea guilty all counts,PENRITH,DRU,M ,0,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000312,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,L ,1,2,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000748,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,11,1,True,1,False,9000223,plea_guilty
+Verd. guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,3,False,1,False,21,1,True,1,False,9000577,verdict_guilty
+Verd.guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,3,False,2,True,3,2,True,1,False,9000279,verdict_guilty
+Verd.guilty all counts,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,False,9000195,verdict_guilty
+Plea guilty all counts,WOLLONGONG,ASS,L ,1,3,True,True,False,False,False,1,False,1,False,7,0,False,1,False,9000822,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,False,9000645,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,19,0,False,1,False,9000766,plea_guilty
+Plea guilty some counts only,WAGGA WAGGA,CSA,S ,1,1,False,True,False,True,False,1,False,1,False,3,0,False,1,False,9000584,plea_guilty
+Plea guilty some counts only,NEWCASTLE,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000797,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000986,plea_guilty
+Plea guilty all counts,TAMWORTH,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False,9000043,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,16,0,False,1,False,9000009,plea_guilty
+Plea guilty all counts,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False,9000458,plea_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,12,1,True,1,False,9000320,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,5,0,False,1,False,9000376,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,L ,1,2,False,True,False,False,False,0,True,3,True,7,0,False,1,False,9000740,plea_guilty
+Plea guilty all counts,GOSFORD,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,10,0,False,1,False,9000526,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,2,2,True,1,False,9000198,plea_guilty
+Plea guilty all counts,PARRAMATTA,DRU,S ,2,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000918,plea_guilty
+plea guilty all counts,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,17,0,False,1,False,9000787,plea_guilty
+Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000701,plea_guilty
+Plea guilty some counts only,COFFS HARBOUR,ZZZ,S ,1,2,False,True,False,False,False,0,True,1,False,12,1,True,1,False,9000912,plea_guilty
+Plea guilty some counts only,PARRAMATTA,THE,S ,1,1,True,True,False,False,False,2,False,1,False,0,0,False,1,True,9000629,plea_guilty
+Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,8,0,False,1,False,9000266,plea_guilty
+plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000575,plea_guilty
+Plea guilty all counts,PENRITH,THE,S ,1,3,False,True,False,False,False,1,False,3,True,7,0,False,1,False,9000681,plea_guilty
+Plea guilty all counts,EAST MAITLAND,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,9,0,False,1,False,9000116,plea_guilty
+Verd.guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False,9000115,verdict_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,3,1,True,1,False,9000578,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,17,0,False,1,False,9000434,plea_guilty
+Plea guilty all counts,GOSFORD,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,False,9000407,plea_guilty
+Plea guilty some counts only,WOLLONGONG,ASS,S ,1,2,False,True,False,True,False,1,False,1,False,1,0,False,1,False,9000955,plea_guilty
+Plea guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,True,False,1,False,1,False,4,0,False,1,False,9000326,plea_guilty
+Plea guilty all counts,LISMORE,THE,S ,1,1,False,True,False,False,False,0,True,1,False,3,1,True,1,False,9000674,plea_guilty
+Verd.guilty all counts,PORT MACQUARIE,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False,9000325,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,0,0,False,1,False,9000291,plea_guilty
+Plea guilty all counts,GOULBURN,ASS,L ,1,1,False,True,False,False,False,2,False,1,False,8,0,False,1,False,9000913,plea_guilty
+Plea guilty all counts,NEWCASTLE,THE,S ,1,2,False,True,False,False,False,1,False,2,True,10,0,False,1,False,9000832,plea_guilty
+Plea guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True,9000032,plea_guilty
+Plea guilty some counts only,PARRAMATTA,ZZZ,L ,1,1,False,True,False,True,False,1,False,1,False,12,0,False,1,False,9000717,plea_guilty
+Plea guilty all counts,PARRAMATTA,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000683,plea_guilty
+Plea guilty all counts,WOLLONGONG,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False,9000127,plea_guilty
+Plea guilty all counts,PARRAMATTA,THE,S ,1,1,False,True,False,False,False,1,False,1,False,1,1,True,1,False,9000088,plea_guilty
+Plea guilty some counts only,CAMPBELLTOWN,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000747,plea_guilty
+Plea guilty some counts only,PARRAMATTA,CSA,M ,2,3,False,True,False,True,False,3,False,1,False,1,0,False,1,False,9000973,plea_guilty
+Plea guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,4,False,4,True,12,0,False,1,False,9000367,plea_guilty
+Plea guilty some counts only,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000523,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,True,False,1,False,3,True,16,0,False,1,False,9000327,plea_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,False,9000705,plea_guilty
+Plea guilty all counts,SYDNEY,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,3,0,False,1,False,9000157,plea_guilty
+Plea guilty all counts,PARRAMATTA,THE,S ,1,2,False,True,False,True,False,2,False,1,False,4,1,True,1,False,9000699,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,L ,0,3,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000898,plea_guilty
+Plea guilty all counts,GRIFFITH,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,14,0,False,1,False,9000554,plea_guilty
+Verd.guilty all counts,Sydney,HOM,VL,2,1,False,True,False,False,True,0,True,1,False,167,0,False,1,True,9000069,verdict_guilty
+Plea guilty all counts,WOLLONGONG,THE,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000293,plea_guilty
+Plea guilty all counts,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,9,1,True,1,False,9000562,plea_guilty
+plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000439,plea_guilty
+Plea guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,18,0,False,1,False,9000343,plea_guilty
+Plea guilty all counts,WOLLONGONG,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,1,1,True,1,False,9000532,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,M ,0,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000300,verdict_guilty
+Verd.guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True,9000094,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000660,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000281,plea_guilty
+Verd.guilty all counts,SYDNEY,CUL,L ,2,4,True,True,False,False,True,2,False,1,False,13,0,False,1,False,9000882,verdict_guilty
+Plea guilty some counts only,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False,9000310,plea_guilty
+Plea guilty all counts,NEWCASTLE,CUL,S ,1,1,False,True,False,False,True,1,False,1,False,8,0,False,1,False,9000061,plea_guilty
+Plea guilty some counts only,GOULBURN,ZZZ,S ,1,1,False,True,False,False,False,1,False,2,True,2,0,False,1,False,9000478,plea_guilty
+Plea guilty all counts,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,False,9000518,plea_guilty
+Plea guilty all counts,ARMIDALE,CSA,S ,1,1,False,True,False,True,False,2,False,1,False,3,0,False,1,False,9000692,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000798,plea_guilty
+Verd.guilty all counts,SYDNEY,CSA,VL,2,4,False,True,False,True,False,9,False,2,True,34,0,False,1,False,9000696,verdict_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,2,True,9,0,False,1,False,9000259,plea_guilty
+Verd.guilty all counts,PORT MACQUARIE,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,24,1,True,1,True,9000329,verdict_guilty
+Verd. guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True,9000481,verdict_guilty
+Plea guilty some counts only,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000777,plea_guilty
+Verd. guilty some counts only,SYDNEY,ROB,M ,1,1,False,True,False,False,False,0,True,1,False,2,1,True,1,False,9000220,verdict_guilty
+Verd.guilty all counts,Sydney,HOM,VL,1,1,True,True,False,False,True,3,False,1,False,117,0,False,1,True,9000003,verdict_guilty
+Plea guilty some counts only,CAMPBELLTOWN,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False,9000090,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,2,True,7,0,False,1,False,9000256,plea_guilty
+Plea guilty all counts,SYDNEY,CSA,S ,1,1,False,True,False,False,False,3,False,1,False,5,0,False,1,False,9000397,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,2,False,True,False,False,False,1,False,2,True,6,0,False,1,False,9000883,plea_guilty
+Verd. guilty some counts only,ORANGE,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,14,1,True,1,False,9000811,verdict_guilty
+Plea guilty all counts,TAMWORTH,DRU,M ,1,1,False,True,False,False,False,0,True,2,True,11,2,True,1,False,9000490,plea_guilty
+Verd.guilty all counts,PENRITH,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False,9000080,verdict_guilty
+Verd. guilty some counts only,SYDNEY,ZZZ,L ,0,1,False,True,False,False,False,1,False,2,True,13,0,False,1,False,9000229,verdict_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000068,plea_guilty
+Plea guilty all counts,NEWCASTLE,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000374,plea_guilty
+Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,8,0,False,1,False,9000611,plea_guilty
+Verd. guilty some counts only,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,1,False,1,False,24,0,False,1,True,9000598,verdict_guilty
+Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000404,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,L ,1,1,True,True,False,False,False,0,True,1,False,27,0,False,1,False,9000771,plea_guilty
+Plea guilty all counts,PENRITH,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,1,0,False,1,False,9000215,plea_guilty
+Verd.guilty all counts - Judge alone,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,31,0,False,1,False,9000498,judge_alone_verdict
+Verd.guilty all counts,SYDNEY,CSA,L ,3,2,False,True,False,True,False,3,False,2,True,5,0,False,1,True,9000809,verdict_guilty
+Plea guilty all counts,PORT MACQUARIE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000008,plea_guilty
+Verd. guilty some counts only,NEWCASTLE,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,3,1,True,1,False,9000544,verdict_guilty
+plea guilty all counts,SYDNEY,ASS,M ,1,2,False,True,False,True,False,1,False,1,False,0,0,False,1,False,9000946,plea_guilty
+Verd. guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,1,False,2,True,14,0,False,1,True,9000102,verdict_guilty
+Plea guilty some counts only,NEWCASTLE,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,3,0,False,1,False,9000810,plea_guilty
+Verd.guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000316,verdict_guilty
+Plea guilty some counts only,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,1,False,2,True,3,0,False,1,False,9000014,plea_guilty
+plea guilty all counts,SYDNEY,CUL,L ,1,1,False,True,False,False,True,4,False,1,False,6,0,False,1,False,9000697,plea_guilty
+Verd.guilty all counts,GOSFORD,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,True,9000048,verdict_guilty
+Plea guilty all counts,PORT MACQUARIE,THE,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000405,plea_guilty
+Plea guilty some counts only,PORT MACQUARIE,CSA,M ,1,2,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000801,plea_guilty
+Plea guilty some counts only,WOLLONGONG,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000311,plea_guilty
+Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,21,0,False,1,False,9000492,plea_guilty
+Plea guilty some counts only,GOULBURN,ASS,S ,1,1,False,True,False,True,True,2,False,1,False,9,0,False,1,False,9000297,plea_guilty
+Plea guilty some counts only,SYDNEY,SEX,S ,2,2,True,True,False,False,False,3,False,1,False,4,0,False,1,False,9000000,plea_guilty
+Plea guilty some counts only,PORT MACQUARIE,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,12,1,True,1,True,9000248,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,0,1,True,1,False,9000636,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,True,9000637,verdict_guilty
+Plea guilty some counts only,Dubbo,THE,S ,1,1,False,True,False,False,False,2,False,2,True,2,2,True,1,False,9000565,plea_guilty
+Plea guilty all counts,COFFS HARBOUR,ASS,L ,1,2,False,True,False,False,False,1,False,2,True,21,2,True,1,False,9000753,plea_guilty
+Plea guilty some counts only,PARRAMATTA,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000981,plea_guilty
+Verd.guilty all counts,SYDNEY,ROB,L ,0,1,False,True,False,False,False,3,False,1,False,29,0,False,1,True,9000313,verdict_guilty
+Plea guilty all counts,TAMWORTH,CSA,M ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False,9000521,plea_guilty
+Verd. guilty some counts only,SYDNEY,SEX,M ,1,3,False,True,False,True,False,1,False,1,False,11,0,False,1,False,9000956,verdict_guilty
+Plea guilty all counts,PENRITH,THE,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000673,plea_guilty
+Verd. guilty some counts only,NEWCASTLE,ROB,M ,1,1,False,True,False,False,False,2,False,2,True,9,0,False,1,False,9000678,verdict_guilty
+Verd.guilty all counts,CAMPBELLTOWN,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,13,0,False,1,False,9000529,verdict_guilty
+Plea guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,2,False,2,True,4,0,False,1,False,9000438,plea_guilty
+Plea guilty all counts,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000452,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,2,False,True,False,True,False,1,False,1,False,7,0,False,1,False,9000991,plea_guilty
+Plea guilty all counts,TAMWORTH,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,7,1,True,1,False,9000242,plea_guilty
+Verd.guilty all counts,SYDNEY,THE,L ,1,1,False,True,False,False,False,2,False,2,True,6,0,False,1,True,9000635,verdict_guilty
+Plea guilty some counts only,PARRAMATTA,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,9,0,False,1,False,9000390,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,0,3,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000907,plea_guilty
+Plea guilty all counts,PENRITH,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000100,plea_guilty
+Verd. guilty some counts only,LISMORE,CSA,VL,1,3,False,True,False,False,False,8,False,1,False,38,0,False,1,False,9000805,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000447,plea_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,3,True,12,2,True,1,False,9000608,plea_guilty
+Plea guilty some counts only,LISMORE,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,5,1,True,1,False,9000428,plea_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,11,False,4,True,1,1,True,1,False,9000579,plea_guilty
+plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,1,0,False,1,False,9000128,plea_guilty
+Verd. guilty some counts only,PENRITH,SEX,L ,1,3,False,True,False,True,False,2,False,1,False,13,1,True,1,False,9000823,verdict_guilty
+Plea guilty all counts,ALBURY,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000118,plea_guilty
+Plea guilty all counts,PENRITH,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,13,0,False,1,False,9000661,plea_guilty
+Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,8,0,False,1,False,9000792,plea_guilty
+Plea guilty some counts only,LISMORE,ASS,M ,1,1,False,True,False,False,False,2,False,1,False,1,0,False,1,False,9000158,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,0,1,False,True,False,False,False,3,False,1,False,0,0,False,1,False,9000491,plea_guilty
+Plea guilty all counts,NEWCASTLE,CUL,S ,1,1,False,True,False,False,True,1,False,1,False,8,0,False,1,False,9000052,plea_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,True,9000011,plea_guilty
+Plea guilty all counts,PENRITH,SEX,S ,1,1,False,True,False,False,False,2,False,1,False,3,0,False,1,False,9000581,plea_guilty
+Plea guilty some counts only,EAST MAITLAND,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False,9000197,plea_guilty
+plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000704,plea_guilty
+Plea guilty some counts only,NEWCASTLE,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,6,0,False,1,False,9000406,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,3,1,True,1,False,9000020,plea_guilty
+Plea guilty all counts,PENRITH,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False,9000107,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,L ,1,2,False,True,False,False,False,1,False,1,False,21,0,False,1,False,9000965,verdict_guilty
+Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000470,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,23,0,False,1,False,9000567,plea_guilty
+plea guilty all counts,PARRAMATTA,ROB,S ,0,1,False,True,False,False,False,2,False,1,False,3,0,False,1,False,9000489,plea_guilty
+Plea guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000644,plea_guilty
+Verd. guilty some counts only,ARMIDALE,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,1,2,True,1,False,9000109,verdict_guilty
+Verd.guilty all counts,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,True,9000165,verdict_guilty
+Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,7,0,False,1,False,9000347,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,True,9000831,plea_guilty
+Verd. guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,2,False,2,True,11,0,False,1,False,9000126,verdict_guilty
+Plea guilty all counts,NEWCASTLE,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000147,plea_guilty
+plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000487,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,True,9000663,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,13,0,False,1,False,9000351,plea_guilty
+Plea guilty some counts only,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000413,plea_guilty
+Verd.guilty all counts,PARRAMATTA,CSA,M ,1,1,False,True,False,False,False,0,True,1,False,10,0,False,1,False,9000553,verdict_guilty
+Verd.guilty all counts,SYDNEY,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,6,1,True,1,True,9000050,verdict_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000263,plea_guilty
+Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000693,plea_guilty
+Verd.guilty all counts,PENRITH,ZZZ,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000846,verdict_guilty
+Plea guilty all counts,Dubbo,ASS,S ,1,1,False,True,False,False,False,1,False,2,True,8,1,True,1,False,9000059,plea_guilty
+Verd.guilty all counts,NEWCASTLE,CSA,L ,1,2,False,True,False,True,False,2,False,1,False,7,0,False,1,False,9000824,verdict_guilty
+Plea guilty some counts only,ALBURY,CSA,S ,1,1,False,True,False,True,False,1,False,1,False,10,1,True,1,False,9000671,plea_guilty
+Verd.guilty all counts,SYDNEY,ZZZ,L ,1,1,False,True,False,False,False,2,False,3,True,11,0,False,1,True,9000123,verdict_guilty
+Plea guilty all counts,PARRAMATTA,SEX,S ,0,1,False,True,False,False,False,1,False,1,False,12,1,True,1,False,9000371,plea_guilty
+Verd.guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True,9000078,verdict_guilty
+Plea guilty all counts,SYDNEY,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000507,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,2,0,False,1,False,9000155,plea_guilty
+Plea guilty some counts only,PENRITH,ROB,S ,0,1,False,True,False,False,False,4,False,1,False,2,0,False,1,False,9000415,plea_guilty
+plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False,9000356,plea_guilty
+Plea guilty all counts,PARRAMATTA,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,12,0,False,1,False,9000085,plea_guilty
+Verd.guilty all counts,SYDNEY,TRA,L ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True,9000028,verdict_guilty
+Plea guilty all counts,PARRAMATTA,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False,9000445,plea_guilty
+Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,8,0,False,1,False,9000576,plea_guilty
+Verd. guilty some counts only,PORT MACQUARIE,ASS,S ,1,2,False,True,False,False,False,1,False,1,False,7,0,False,1,False,9000755,verdict_guilty
+Plea guilty all counts,PARRAMATTA,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000647,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000246,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,2,False,True,False,False,False,1,False,1,False,11,0,False,1,False,9000813,plea_guilty
+Plea guilty all counts,Dubbo,ASS,M ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False,9000053,plea_guilty
+Verd.guilty all counts,SYDNEY,SEX,L ,1,2,False,True,False,False,False,1,False,1,False,7,0,False,1,False,9000969,verdict_guilty
+Verd. guilty some counts only,Dubbo,CSA,L ,1,1,False,True,True,False,False,1,False,1,False,11,0,False,1,True,9000628,verdict_guilty
+Verd.guilty all counts,TAREE,CSA,L ,1,1,False,True,False,False,False,2,False,1,False,5,0,False,1,False,9000566,verdict_guilty
+Verd.guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,False,9000055,verdict_guilty
+Plea guilty all counts,SYDNEY,CSA,VL,4,3,False,True,False,False,False,7,False,1,False,9,0,False,1,False,9000892,plea_guilty
+Plea guilty some counts only,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000765,plea_guilty
+plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False,9000666,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000741,plea_guilty
+Plea guilty all counts,NOWRA,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,3,1,True,1,False,9000727,plea_guilty
+Verd.guilty all counts,NEWCASTLE,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True,9000233,verdict_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,2,False,2,True,3,2,True,1,False,9000931,plea_guilty
+Verd. guilty some counts only,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000335,verdict_guilty
+Verd. guilty some counts only,NEWCASTLE,SEX,VL,2,4,True,True,False,False,False,1,False,1,False,40,0,False,1,True,9000849,verdict_guilty
+Verd.guilty all counts,WAGGA WAGGA,SEX,L ,1,1,False,True,False,False,False,2,False,1,False,19,1,True,1,True,9000778,verdict_guilty
+Plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,34,0,False,1,False,9000145,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000943,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,True,True,False,False,True,2,False,1,False,1,0,False,1,False,9000856,plea_guilty
+Plea guilty some counts only,CAMPBELLTOWN,ASS,S ,1,2,False,True,False,True,False,1,False,1,False,3,0,False,1,False,9000953,plea_guilty
+Verd. guilty some counts only,SYDNEY,ROB,L ,1,1,False,True,False,False,False,2,False,1,False,40,0,False,1,False,9000076,verdict_guilty
+Plea guilty all counts,CAMPBELLTOWN,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000084,plea_guilty
+plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000218,plea_guilty
+Plea guilty some counts only,GRIFFITH,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False,9000732,plea_guilty
+Verd.guilty all counts,COFFS HARBOUR,CSA,L ,1,1,False,True,False,False,False,2,False,1,False,5,0,False,1,False,9000249,verdict_guilty
+Plea guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,1,False,1,False,9,1,True,1,False,9000535,plea_guilty
+Plea guilty all counts,COFFS HARBOUR,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000605,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False,9000509,plea_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000105,plea_guilty
+Verd.guilty all counts,SYDNEY,ZZZ,L ,0,1,False,True,False,False,False,1,False,2,True,7,0,False,1,True,9000204,verdict_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000613,plea_guilty
+Plea guilty all counts,SYDNEY,SEX,S ,1,1,False,True,False,False,False,0,True,1,False,19,0,False,1,False,9000181,plea_guilty
+Plea guilty all counts,GOSFORD,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000182,plea_guilty
+Verd.guilty all counts,COFFS HARBOUR,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,19,1,True,1,False,9000273,verdict_guilty
+Plea guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,4,0,False,1,False,9000286,plea_guilty
+plea guilty all counts,SYDNEY,SEX,M ,1,2,False,True,False,False,False,1,False,2,True,4,0,False,1,False,9000911,plea_guilty
+Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000729,plea_guilty
+Plea guilty all counts,NEWCASTLE,ZZZ,S ,0,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000877,plea_guilty
+plea guilty all counts,Sydney,HOM,L ,1,1,False,True,False,False,True,2,False,1,False,23,0,False,1,False,9000545,plea_guilty
+Plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,7,0,False,1,False,9000133,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,L ,2,1,False,True,False,False,False,3,False,4,True,10,0,False,1,False,9000459,plea_guilty
+Plea guilty some counts only,Sydney,HOM,L ,0,1,False,True,False,False,True,2,False,1,False,28,0,False,1,False,9000117,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000703,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,VL,1,1,False,True,False,False,False,0,True,2,True,18,0,False,1,False,9000027,plea_guilty
+Plea guilty some counts only,PENRITH,THE,L ,1,1,False,True,False,False,False,3,False,1,False,3,1,True,1,False,9000744,plea_guilty
+Verd. guilty some counts only,PENRITH,ASS,L ,1,1,False,True,False,False,True,1,False,1,False,18,0,False,1,True,9000007,verdict_guilty
+Plea guilty some counts only,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000164,plea_guilty
+Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,0,True,2,True,10,0,False,1,False,9000308,verdict_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False,9000315,plea_guilty
+plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000089,plea_guilty
+plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False,9000606,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,ROB,S ,0,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False,9000516,plea_guilty
+Verd.guilty all counts,CAMPBELLTOWN,ROB,L ,1,1,False,True,False,False,False,1,False,2,True,14,0,False,1,False,9000276,verdict_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,2,False,True,False,False,False,1,False,2,True,4,2,True,1,False,9000714,plea_guilty
+Plea guilty all counts,PARRAMATTA,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,13,0,False,1,False,9000067,plea_guilty
+Plea guilty all counts,GOSFORD,CUL,S ,1,1,False,True,False,False,True,2,False,1,False,23,0,False,1,False,9000005,plea_guilty
+Verd.guilty all counts,GOSFORD,ASS,L ,1,1,False,True,False,False,False,2,False,1,False,18,0,False,1,True,9000167,verdict_guilty
+Plea guilty all counts,CAMPBELLTOWN,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,1,0,False,1,False,9000022,plea_guilty
+Verd. guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000731,verdict_guilty
+Plea guilty some counts only,Dubbo,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False,9000510,plea_guilty
+Verd.guilty all counts,SYDNEY,ROB,L ,0,1,False,True,False,False,False,0,True,2,True,21,2,True,1,False,9000321,verdict_guilty
+Plea guilty some counts only,CAMPBELLTOWN,CSA,M ,2,2,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000966,plea_guilty
+Plea guilty some counts only,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000431,plea_guilty
+Verd.guilty all counts,SYDNEY,THE,L ,0,3,False,True,False,False,False,2,False,3,True,28,3,True,1,True,9000873,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,2,True,4,1,True,1,False,9000319,plea_guilty
+Plea guilty some counts only,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000665,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000688,plea_guilty
+Plea guilty all counts,SYDNEY,DAM,S ,1,1,False,True,False,False,False,0,True,1,False,13,0,False,1,True,9000106,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,8,0,False,1,True,9000101,plea_guilty
+Verd. guilty some counts only,BEGA,ASS,L ,1,1,False,True,False,True,False,2,False,1,False,0,1,True,1,False,9000733,verdict_guilty
+Plea guilty all counts,NEWCASTLE,THE,M ,1,1,False,True,False,False,False,2,False,2,True,3,0,False,1,False,9000775,plea_guilty
+Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,7,0,False,1,False,9000258,plea_guilty
+Verd.guilty all counts,KATOOMBA,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000964,verdict_guilty
+plea guilty all counts,SYDNEY,ROB,S ,3,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000224,plea_guilty
+Verd.guilty all counts - Judge alone,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000634,judge_alone_verdict
+Plea guilty all counts,PENRITH,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000601,plea_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,2,False,1,False,7,0,False,1,False,9000624,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,S ,1,1,False,True,False,False,False,4,False,1,False,14,0,False,1,True,9000418,verdict_guilty
+Plea guilty all counts,BATHURST,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000112,plea_guilty
+Plea guilty all counts,WOLLONGONG,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,True,9000602,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,ASS,VL,1,1,False,True,False,False,False,2,False,5,True,33,5,True,1,False,9000038,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,S ,2,3,False,True,False,False,False,0,True,2,True,29,0,False,1,False,9000830,verdict_guilty
+Plea guilty some counts only,WOLLONGONG,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,14,1,True,1,False,9000265,plea_guilty
+Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,24,0,False,1,True,9000017,plea_guilty
+Verd.guilty all counts,Sydney,HOM,VL,1,1,False,True,False,False,True,1,False,1,False,78,0,False,1,False,9000619,verdict_guilty
+Plea guilty all counts,BATHURST,ASS,M ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False,9000278,plea_guilty
+Verd. guilty some counts only,SYDNEY,ASS,VL,1,1,False,True,False,False,False,0,True,1,False,27,0,False,1,True,9000168,verdict_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,3,False,1,False,2,1,True,1,False,9000473,plea_guilty
+Verd.guilty all counts,WOLLONGONG,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000383,verdict_guilty
+Plea guilty some counts only,SYDNEY,CSA,M ,1,3,False,True,False,False,False,8,False,1,False,39,0,False,1,False,9000796,plea_guilty
+Plea guilty some counts only,PARRAMATTA,CSA,S ,1,1,False,True,False,True,False,2,False,1,False,2,0,False,1,False,9000582,plea_guilty
+Plea guilty some counts only,PENRITH,ASS,L ,0,1,False,True,False,False,False,1,False,1,False,31,0,False,1,True,9000041,plea_guilty
+Verd.guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,13,1,True,1,False,9000568,verdict_guilty
+Verd. guilty some counts only,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,True,9000620,verdict_guilty
+Plea guilty some counts only,PARRAMATTA,CSA,L ,2,1,False,True,False,True,False,3,False,1,False,22,0,False,1,False,9000711,plea_guilty
+Verd.guilty all counts,TAMWORTH,CSA,M ,1,3,False,True,False,True,False,1,False,1,False,7,0,False,1,False,9000959,verdict_guilty
+Plea guilty some counts only,SYDNEY,ROB,L ,2,2,False,True,False,False,False,3,False,4,True,0,0,False,1,False,9000826,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000238,plea_guilty
+Plea guilty some counts only,NEWCASTLE,DRU,S ,0,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000976,plea_guilty
+Verd.guilty all counts,SYDNEY,SEX,L ,1,2,False,True,False,True,False,1,False,1,False,6,0,False,1,False,9000804,verdict_guilty
+Plea guilty all counts,PENRITH,ROB,L ,0,1,False,True,False,False,False,1,False,2,True,6,2,True,1,False,9000262,plea_guilty
+Plea guilty some counts only,SYDNEY,CSA,S ,1,1,False,True,False,False,False,6,False,1,False,4,0,False,1,False,9000228,plea_guilty
+plea guilty all counts,SYDNEY,DRU,M ,1,2,False,True,False,False,False,0,True,1,False,6,0,False,1,True,9000984,plea_guilty
+Plea guilty all counts,WAGGA WAGGA,DAM,S ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False,9000189,plea_guilty
+Plea guilty all counts,SYDNEY,TRA,S ,1,1,False,True,False,False,True,1,False,1,False,11,0,False,1,True,9000212,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,L ,1,2,False,True,False,True,False,1,False,1,False,4,0,False,1,False,9000915,verdict_guilty
+Plea guilty all counts,GOSFORD,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000770,plea_guilty
+Plea guilty all counts,ARMIDALE,DAM,S ,1,1,False,True,False,False,False,0,True,1,False,20,0,False,1,False,9000176,plea_guilty
+Plea guilty all counts,GOSFORD,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000531,plea_guilty
+Verd.guilty all counts - Judge alone,GOULBURN,ROB,L ,1,1,False,True,False,False,False,0,True,2,True,26,0,False,1,True,9000552,judge_alone_verdict
+Plea guilty some counts only,ALBURY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,True,9000494,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,L ,1,2,False,True,False,True,False,1,False,1,False,15,0,False,1,True,9000756,verdict_guilty
+Plea guilty all counts,PORT MACQUARIE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,6,1,True,1,True,9000599,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,L ,3,4,False,True,False,False,False,4,False,1,False,14,0,False,1,False,9000843,verdict_guilty
+Plea guilty some counts only,GOULBURN,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000726,plea_guilty
+Verd.guilty all counts,CAMPBELLTOWN,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,3,1,True,1,False,9000550,verdict_guilty
+Plea guilty all counts,LISMORE,CSA,S ,1,1,False,True,False,False,False,2,False,1,False,6,0,False,1,True,9000125,plea_guilty
+Plea guilty some counts only,QUEANBEYAN,THE,S ,1,1,False,True,False,False,False,0,True,1,False,4,1,True,1,False,9000720,plea_guilty
+Verd.guilty some counts only - Judge alone,NEWCASTLE,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,10,0,False,1,False,9000700,judge_alone_verdict
+Plea guilty all counts,NEWCASTLE,CSA,S ,2,2,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000922,plea_guilty
+Verd.guilty all counts,SYDNEY,ROB,M ,1,1,False,True,False,False,False,0,True,1,False,84,0,False,1,False,9000148,verdict_guilty
+Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,True,9000033,plea_guilty
+Plea guilty some counts only,GOSFORD,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000643,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000612,plea_guilty
+Plea guilty all counts,NEWCASTLE,DRU,M ,1,1,False,True,False,False,False,0,True,2,True,4,1,True,1,False,9000828,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000226,plea_guilty
+Plea guilty some counts only,BEGA,THE,S ,1,1,False,True,False,True,False,2,False,1,False,5,0,False,1,False,9000852,plea_guilty
+Plea guilty some counts only,SYDNEY,THE,M ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000410,plea_guilty
+Plea guilty some counts only,Dubbo,THE,S ,1,2,False,True,False,False,False,2,False,1,False,0,1,True,1,False,9000851,plea_guilty
+Plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False,9000610,plea_guilty
+Plea guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,11,0,False,1,True,9000757,plea_guilty
+Plea guilty some counts only,GOSFORD,ROB,L ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000821,plea_guilty
+Plea guilty all counts,SYDNEY,CSA,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000284,plea_guilty
+Verd. guilty some counts only,PARRAMATTA,CSA,S ,1,3,False,True,False,True,False,1,False,1,False,4,0,False,1,False,9000978,verdict_guilty
+Verd. guilty some counts only,NEWCASTLE,CSA,S ,1,2,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000834,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,0,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000512,plea_guilty
+Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,6,0,False,1,False,9000384,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,0,1,True,1,False,9000786,plea_guilty
+Plea guilty all counts,TAMWORTH,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,26,0,False,1,False,9000799,plea_guilty
+Plea guilty some counts only,SYDNEY,SEX,S ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,False,9000298,plea_guilty
+Plea guilty some counts only,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,10,0,False,1,False,9000314,plea_guilty
+Plea guilty some counts only,NEWCASTLE,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,3,0,False,1,False,9000500,plea_guilty
+Verd. guilty some counts only,NEWCASTLE,SEX,L ,1,1,False,True,False,False,False,2,False,1,False,8,0,False,1,False,9000425,verdict_guilty
+Plea guilty all counts,NEWCASTLE,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False,9000472,plea_guilty
+Plea guilty all counts,COFFS HARBOUR,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000213,plea_guilty
+Plea guilty all counts,PENRITH,ASS,L ,0,1,False,True,False,False,False,2,False,1,False,9,1,True,1,False,9000232,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000600,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,ASS,S ,0,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False,9000296,plea_guilty
+Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,4,False,2,True,9,0,False,1,False,9000042,plea_guilty
+plea guilty all counts,PARRAMATTA,HOM,S ,1,1,False,True,False,False,True,1,False,1,False,0,0,False,1,True,9000079,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,M ,2,2,False,True,False,False,False,2,False,2,True,3,1,True,1,False,9000812,plea_guilty
+Plea guilty all counts,PARRAMATTA,SEX,S ,1,1,False,True,False,False,False,3,False,1,False,12,0,False,1,True,9000461,plea_guilty
+Plea guilty some counts only,PARRAMATTA,ASS,L ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000129,plea_guilty
+verd.guilty all counts,MOREE,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000687,verdict_guilty
+Plea guilty some counts only,NEWCASTLE,THE,S ,1,2,False,True,False,False,False,2,False,1,False,0,1,True,1,False,9000989,plea_guilty
+Plea guilty all counts,SYDNEY,ZZZ,M ,1,1,False,True,False,True,False,1,False,4,True,6,0,False,1,False,9000524,plea_guilty
+Plea guilty all counts,EAST MAITLAND,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000234,plea_guilty
+Verd. guilty some counts only,TAREE,ASS,L ,1,2,False,True,False,True,False,0,True,1,False,9,0,False,1,True,9000923,verdict_guilty
+Verd. guilty some counts only,SYDNEY,SEX,L ,1,1,False,True,False,False,False,1,False,2,True,12,2,True,1,False,9000618,verdict_guilty
+Plea guilty some counts only,PARRAMATTA,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,False,9000323,plea_guilty
+Plea guilty all counts,NEWCASTLE,ROB,M ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,False,9000420,plea_guilty
+Plea guilty all counts,WOLLONGONG,SEX,S ,1,1,False,True,False,False,False,1,False,2,True,11,0,False,1,False,9000231,plea_guilty
+Plea guilty all counts,PARRAMATTA,ROB,M ,1,1,False,True,False,False,False,0,True,1,False,11,0,False,1,False,9000633,plea_guilty
+Verd.guilty all counts,GOSFORD,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False,9000451,verdict_guilty
+Plea guilty some counts only,SYDNEY,THE,S ,1,1,False,True,False,False,False,2,False,1,False,6,1,True,1,False,9000328,plea_guilty
+verd.guilty all counts,GOSFORD,THE,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000134,verdict_guilty
+Verd.guilty all counts,SYDNEY,CSA,S ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,False,9000675,verdict_guilty
+Plea guilty all counts,PENRITH,DAM,S ,1,2,False,True,False,False,False,1,False,2,True,11,1,True,1,False,9000972,plea_guilty
+Plea guilty all counts,PORT MACQUARIE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000162,plea_guilty
+Plea guilty all counts,PARRAMATTA,DRU,M ,1,1,False,True,False,False,False,0,True,2,True,16,0,False,1,False,9000639,plea_guilty
+Plea guilty all counts,NEWCASTLE,CSA,S ,1,2,False,True,False,True,False,2,False,1,False,3,0,False,1,False,9000872,plea_guilty
+Verd.guilty all counts,PORT MACQUARIE,SEX,M ,2,2,False,True,False,False,False,1,False,1,False,7,0,False,1,False,9000990,verdict_guilty
+Verd. guilty some counts only,SYDNEY,SEX,S ,1,2,False,True,False,False,False,1,False,1,False,10,0,False,1,False,9000939,verdict_guilty
+Plea guilty all counts,PARRAMATTA,CSA,L ,1,1,False,True,False,False,False,3,False,1,False,6,0,False,1,False,9000525,plea_guilty
+Plea guilty all counts,BATHURST,THE,S ,1,1,False,True,False,False,False,2,False,1,False,1,1,True,1,False,9000677,plea_guilty
+Plea guilty some counts only,East Maitland,HOM,S ,2,1,False,True,False,False,True,3,False,1,False,24,0,False,1,True,9000207,plea_guilty
+Verd. guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,True,False,4,False,1,False,1,0,False,1,False,9000903,verdict_guilty
+Plea guilty all counts,CAMPBELLTOWN,CSA,S ,1,1,False,True,False,False,False,1,False,2,True,8,0,False,1,True,9000019,plea_guilty
+plea guilty all counts,SYDNEY,DRU,S ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000800,plea_guilty
+Plea guilty all counts,GOSFORD,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,1,True,1,False,9000538,plea_guilty
+plea guilty all counts,COFFS HARBOUR,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000381,plea_guilty
+Plea guilty some counts only,LISMORE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,7,0,False,1,True,9000184,plea_guilty
+plea guilty all counts,LISMORE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000517,plea_guilty
+Plea guilty some counts only,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000506,plea_guilty
+plea guilty all counts,PENRITH,ZZZ,L ,1,1,True,True,False,False,False,0,True,1,False,1,0,False,1,True,9000236,plea_guilty
+Verd. guilty some counts only,Sydney,HOM,L ,2,1,False,True,False,True,True,4,False,1,False,28,0,False,1,False,9000609,verdict_guilty
+Plea guilty all counts,PENRITH,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000754,plea_guilty
+Verd.guilty all counts,Sydney,HOM,L ,0,1,False,True,False,False,True,6,False,2,True,99,0,False,1,True,9000476,verdict_guilty
+Plea guilty some counts only,PENRITH,DAM,S ,1,1,False,True,False,False,False,3,False,1,False,4,0,False,1,False,9000063,plea_guilty
+Plea guilty all counts,COFFS HARBOUR,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,11,1,True,1,False,9000541,plea_guilty
+Plea guilty some counts only,MOREE,ASS,M ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000941,plea_guilty
+plea guilty all counts,SYDNEY,ZZZ,M ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,True,9000961,plea_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000527,plea_guilty
+Plea guilty some counts only,CAMPBELLTOWN,ASS,S ,1,2,False,True,False,True,False,2,False,1,False,2,0,False,1,False,9000925,plea_guilty
+Plea guilty some counts only,COFFS HARBOUR,DRU,S ,0,3,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000932,plea_guilty
+Plea guilty all counts,PARRAMATTA,DRU,S ,2,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000124,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,10,0,False,1,False,9000190,plea_guilty
+Verd.guilty all counts,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,7,0,False,1,False,9000194,verdict_guilty
+Verd. guilty some counts only,SYDNEY,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000690,verdict_guilty
+Verd. guilty some counts only,Sydney,HOM,L ,2,1,False,True,False,False,True,0,True,1,False,36,0,False,1,False,9000359,verdict_guilty
+Plea guilty some counts only,WOLLONGONG,ASS,L ,2,2,False,True,False,True,False,2,False,1,False,7,1,True,1,False,9000921,plea_guilty
+Plea guilty all counts,NEWCASTLE,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,28,0,False,1,False,9000483,plea_guilty
+Verd.guilty all counts,SYDNEY,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,3,0,False,1,False,9000561,verdict_guilty
+Verd. guilty some counts only,CAMPBELLTOWN,CSA,L ,1,1,False,True,False,False,False,2,False,1,False,6,0,False,1,False,9000625,verdict_guilty
+Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,3,True,17,1,True,1,False,9000354,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,1,0,False,1,False,9000416,plea_guilty
+Plea guilty some counts only,CAMPBELLTOWN,ROB,L ,1,1,False,True,False,False,False,9,False,2,True,15,1,True,1,False,9000026,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,2,False,1,False,16,0,False,1,False,9000669,plea_guilty
+Verd. guilty some counts only,SYDNEY,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,8,0,False,1,False,9000141,verdict_guilty
+Plea guilty all counts,NEWCASTLE,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000530,plea_guilty
+Verd.guilty all counts,SYDNEY,SEX,L ,1,3,False,True,False,False,False,2,False,1,False,29,0,False,1,False,9000908,verdict_guilty
+Plea guilty some counts only,WOLLONGONG,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000774,plea_guilty
+Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,0,True,2,True,0,0,False,1,True,9000058,plea_guilty
+Plea guilty some counts only,SYDNEY,SEX,S ,1,1,False,True,False,True,False,3,False,1,False,6,0,False,1,False,9000650,plea_guilty
+Plea guilty all counts,WAGGA WAGGA,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000066,plea_guilty
+Verd.guilty all counts,SYDNEY,FRA,L ,1,1,False,True,False,False,False,0,True,2,True,35,0,False,1,False,9000179,verdict_guilty
+Plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000270,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000217,plea_guilty
+Plea guilty some counts only,SYDNEY,SEX,M ,1,1,False,True,False,False,False,1,False,1,False,10,1,True,1,False,9000432,plea_guilty
+Plea guilty some counts only,Sydney,HOM,S ,1,1,False,True,False,False,True,3,False,1,False,50,0,False,1,False,9000012,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,11,0,False,1,False,9000676,verdict_guilty
+Plea guilty some counts only,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000111,plea_guilty
+Verd.guilty all counts,PARRAMATTA,CSA,M ,1,3,False,True,False,False,False,1,False,1,False,7,0,False,1,False,9000861,verdict_guilty
+Verd. guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,1,False,2,True,12,0,False,1,True,9000694,verdict_guilty
+plea guilty all counts,CAMPBELLTOWN,ROB,S ,1,1,False,True,False,False,False,3,False,1,False,0,1,True,1,False,9000680,plea_guilty
+Plea guilty all counts,PARRAMATTA,CSA,S ,1,3,False,True,False,True,False,1,False,1,False,4,0,False,1,False,9000930,plea_guilty
+Verd.guilty some counts only - Judge alone,GOSFORD,CSA,L ,1,1,False,True,False,False,False,1,False,1,False,16,0,False,1,False,9000332,judge_alone_verdict
+Plea guilty all counts,SYDNEY,DAM,S ,1,1,False,True,False,False,False,0,True,1,False,1,0,False,1,False,9000193,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,0,0,False,1,False,9000269,plea_guilty
+Plea guilty all counts,TAMWORTH,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,5,1,True,1,False,9000393,plea_guilty
+Plea guilty some counts only,SYDNEY,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,20,0,False,1,False,9000464,plea_guilty
+Verd.guilty all counts,SYDNEY,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000998,verdict_guilty
+plea guilty all counts,SYDNEY,SEX,VL,2,2,False,True,False,True,False,1,False,1,False,8,0,False,1,False,9000839,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,10,0,False,1,True,9000596,plea_guilty
+Verd. guilty some counts only,PARRAMATTA,CSA,L ,1,1,False,True,False,True,False,1,False,1,False,6,0,False,1,True,9000807,verdict_guilty
+Plea guilty all counts,WOLLONGONG,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000387,plea_guilty
+Plea guilty all counts,PARRAMATTA,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000163,plea_guilty
+Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,2,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000853,plea_guilty
+Plea guilty all counts,GOSFORD,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000203,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,True,False,2,False,2,True,10,0,False,1,False,9000294,plea_guilty
+Plea guilty all counts,LISMORE,DAM,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000685,plea_guilty
+Plea guilty all counts,PENRITH,ASS,S ,0,1,False,True,False,False,False,1,False,1,False,7,0,False,1,True,9000156,plea_guilty
+Verd. guilty some counts only,PARRAMATTA,SEX,L ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,True,9000837,verdict_guilty
+Plea guilty all counts,PARRAMATTA,DRU,L ,2,3,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000992,plea_guilty
+Plea guilty all counts,PARRAMATTA,THE,S ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,True,9000064,plea_guilty
+Plea guilty some counts only,CAMPBELLTOWN,SEX,M ,1,1,False,True,False,True,False,0,True,1,False,5,0,False,1,False,9000626,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,M ,2,1,False,True,False,False,False,0,True,1,False,42,0,False,1,False,9000221,plea_guilty
+Plea guilty all counts,PARRAMATTA,THE,M ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000202,plea_guilty
+Verd.guilty all counts,LISMORE,ASS,L ,1,1,False,True,False,False,False,4,False,1,False,7,1,True,1,False,9000649,verdict_guilty
+Plea guilty some counts only,SYDNEY,ZZZ,M ,2,1,False,True,False,False,False,0,True,2,True,63,0,False,1,False,9000307,plea_guilty
+Plea guilty all counts,GOSFORD,DAM,S ,1,1,False,True,False,True,False,1,False,1,False,11,0,False,1,False,9000698,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,13,0,False,1,False,9000024,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,M ,1,1,False,True,False,False,False,0,True,1,False,1,1,True,1,False,9000424,plea_guilty
+Plea guilty some counts only,SYDNEY,CUL,S ,1,3,False,True,False,False,True,3,False,1,False,9,0,False,1,False,9000881,plea_guilty
+Plea guilty some counts only,SYDNEY,ASS,M ,1,1,False,True,False,True,False,1,False,1,False,7,1,True,1,False,9000251,plea_guilty
+Plea guilty all counts,PENRITH,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000154,plea_guilty
+Verd.guilty all counts,Wagga Wagga,HOM,L ,1,1,False,True,False,False,True,6,False,1,False,35,0,False,1,True,9000712,verdict_guilty
+Plea guilty some counts only,SYDNEY,ASS,M ,1,1,False,True,False,False,False,0,True,1,False,10,0,False,1,False,9000257,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,True,False,1,False,1,False,9,0,False,1,False,9000305,plea_guilty
+Verd.guilty all counts,NEWCASTLE,ASS,M ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,True,9000818,verdict_guilty
+Verd. guilty some counts only,NEWCASTLE,ASS,L ,1,2,False,True,False,False,False,1,False,3,True,6,1,True,1,False,9000867,verdict_guilty
+Verd.guilty all counts,PARRAMATTA,CSA,L ,1,1,False,True,False,True,False,1,False,1,False,2,0,False,1,False,9000691,verdict_guilty
+Verd.guilty all counts - Judge alone,PARRAMATTA,ASS,L ,1,1,True,True,False,False,False,0,True,1,False,16,0,False,1,False,9000592,judge_alone_verdict
+Verd.guilty all counts,WOLLONGONG,CSA,L ,1,1,False,True,False,False,False,2,False,1,False,3,0,False,1,True,9000358,verdict_guilty
+Plea guilty some counts only,LISMORE,CSA,L ,1,1,False,True,False,False,False,4,False,1,False,10,0,False,1,False,9000559,plea_guilty
+Verd. guilty some counts only,PARRAMATTA,DRU,M ,1,1,False,True,False,False,False,0,True,8,True,12,1,True,1,False,9000522,verdict_guilty
+plea guilty all counts,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,4,0,False,1,False,9000077,plea_guilty
+Plea guilty all counts,PARRAMATTA,ZZZ,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000479,plea_guilty
+Plea guilty all counts,SYDNEY,ASS,S ,1,1,False,True,False,True,False,1,False,1,False,5,0,False,1,False,9000593,plea_guilty
+verd.guilty all counts,SYDNEY,ZZZ,VL,1,1,False,True,False,False,False,0,True,1,False,47,0,False,1,False,9000560,verdict_guilty
+Plea guilty all counts,PENRITH,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,True,9000037,plea_guilty
+Plea guilty all counts,PARRAMATTA,CSA,S ,1,3,False,True,False,False,False,3,False,1,False,0,0,False,1,False,9000960,plea_guilty
+Plea guilty some counts only,LISMORE,ASS,L ,2,3,False,True,False,False,False,2,False,2,True,6,0,False,1,False,9000869,plea_guilty
+Plea guilty some counts only,SYDNEY,THE,S ,1,1,False,True,False,False,False,0,True,1,False,2,0,False,1,False,9000081,plea_guilty
+Verd.guilty all counts,SYDNEY,ASS,L ,1,1,False,True,False,False,False,0,True,1,False,40,0,False,1,False,9000289,verdict_guilty
+plea guilty all counts,PENRITH,ZZZ,S ,1,2,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000862,plea_guilty
+Plea guilty some counts only,PENRITH,ASS,S ,0,1,False,True,False,False,False,1,False,1,False,10,0,False,1,False,9000364,plea_guilty
+Verd. guilty some counts only,PARRAMATTA,CSA,L ,0,1,False,True,False,False,False,2,False,1,False,11,0,False,1,False,9000309,verdict_guilty
+Verd. guilty some counts only,NOWRA,ZZZ,M ,1,1,False,True,False,False,False,1,False,2,True,5,1,True,1,False,9000764,verdict_guilty
+Plea guilty some counts only,SYDNEY,CSA,M ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False,9000782,plea_guilty
+Plea guilty all counts,SYDNEY,ROB,S ,1,1,False,True,False,False,False,0,True,1,False,0,0,False,1,False,9000254,plea_guilty
+Verd.guilty all counts,SYDNEY,THE,L ,0,1,False,True,False,False,False,0,True,2,True,11,2,True,1,True,9000573,verdict_guilty
+plea guilty all counts,PARRAMATTA,ZZZ,L ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000497,plea_guilty
+Verd. guilty some counts only,NEWCASTLE,ASS,L ,1,2,False,True,False,False,False,1,False,1,False,7,0,False,1,False,9000706,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ASS,S ,1,1,False,True,False,False,False,2,False,1,False,9,0,False,1,False,9000417,plea_guilty
+Verd.guilty all counts,SYDNEY,DRU,L ,1,1,False,True,False,False,False,0,True,1,False,9,0,False,1,False,9000614,verdict_guilty
+Plea guilty all counts,PARRAMATTA,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,22,0,False,1,False,9000056,plea_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,1,1,False,True,False,False,False,0,True,1,False,6,0,False,1,False,9000110,plea_guilty
+Plea guilty all counts,PARRAMATTA,THE,M ,1,1,False,True,False,True,False,2,False,1,False,0,0,False,1,False,9000897,plea_guilty
+Plea guilty some counts only,PARRAMATTA,ROB,S ,0,1,False,True,False,False,False,1,False,1,False,6,1,True,1,False,9000303,plea_guilty
+Plea guilty some counts only,SYDNEY,THE,L ,1,1,False,True,False,False,False,1,False,1,False,2,1,True,1,False,9000520,plea_guilty
+Plea guilty some counts only,Sydney,HOM,S ,1,2,False,True,False,False,True,2,False,1,False,36,0,False,1,True,9000463,plea_guilty
+Verd.guilty all counts,SYDNEY,ROB,L ,1,1,False,True,False,False,False,0,True,1,False,12,0,False,1,False,9000504,verdict_guilty
+Plea guilty some counts only,NEWCASTLE,ASS,M ,1,1,False,True,False,True,False,1,False,1,False,12,0,False,1,False,9000707,plea_guilty
+Plea guilty some counts only,SYDNEY,ASS,S ,1,1,False,True,False,False,False,2,False,2,True,22,1,True,1,False,9000096,plea_guilty
+Plea guilty all counts,SYDNEY,THE,M ,1,1,False,True,False,False,False,0,True,1,False,10,0,False,1,True,9000241,plea_guilty
+Plea guilty all counts,PARRAMATTA,DRU,S ,0,1,False,True,False,False,False,0,True,1,False,5,0,False,1,False,9000372,plea_guilty
+Plea guilty some counts only,PORT MACQUARIE,ASS,S ,1,1,False,True,False,False,False,1,False,1,False,4,0,False,1,False,9000199,plea_guilty
+Plea guilty all counts,GRAFTON,ASS,M ,1,1,False,True,False,False,False,2,False,1,False,0,0,False,1,False,9000349,plea_guilty
+Plea guilty all counts,WOLLONGONG,CSA,M ,1,1,False,True,False,False,False,1,False,1,False,6,0,False,1,False,9000135,plea_guilty
+Plea guilty all counts,NEWCASTLE,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,12,0,False,1,False,9000049,plea_guilty
+Plea guilty all counts,NEWCASTLE,SEX,S ,1,1,False,True,False,False,False,1,False,1,False,5,0,False,1,False,9000243,plea_guilty
+Plea guilty all counts,TAREE,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,4,1,True,1,False,9000514,plea_guilty
+Plea guilty all counts,SYDNEY,SEX,L ,1,3,False,True,False,False,False,1,False,1,False,20,0,False,1,False,9000790,plea_guilty
+Plea guilty some counts only,MOREE,DRU,S ,1,1,False,True,False,False,False,0,True,2,True,4,0,False,1,False,9000684,plea_guilty
+Plea guilty some counts only,SYDNEY,CSA,S ,1,1,False,True,False,True,False,1,False,1,False,7,0,False,1,False,9000743,plea_guilty
+Plea guilty all counts,ALBURY,ASS,S ,2,3,False,True,False,True,False,4,False,1,False,20,0,False,1,False,9000894,plea_guilty
+Plea guilty some counts only,SYDNEY,ASS,L ,2,2,False,True,False,False,False,0,True,2,True,11,1,True,1,False,9000936,plea_guilty
+Plea guilty some counts only,SYDNEY,ASS,L ,1,1,False,True,False,False,False,3,False,1,False,27,0,False,1,False,9000013,plea_guilty
+Plea guilty all counts,WOLLONGONG,CSA,S ,1,1,False,True,False,False,False,1,False,1,False,0,0,False,1,False,9000352,plea_guilty
+Verd.guilty some counts only - Judge alone,CAMPBELLTOWN,SEX,L ,1,3,False,True,False,True,False,1,False,1,False,13,0,False,1,False,9000841,judge_alone_verdict
+Plea guilty all counts,EAST MAITLAND,THE,S ,1,1,False,True,False,False,False,1,False,1,False,2,0,False,1,False,9000132,plea_guilty
+Verd.guilty all counts,Sydney,HOM,VL,2,1,False,True,False,False,True,1,False,1,False,131,0,False,1,False,9000408,verdict_guilty
+Verd. guilty some counts only,SYDNEY,CSA,L ,1,3,False,True,False,False,False,1,False,1,False,17,0,False,1,False,9000935,verdict_guilty
+Plea guilty all counts,SYDNEY,DRU,S ,0,1,False,True,False,False,False,0,True,1,False,3,0,False,1,False,9000144,plea_guilty
+Plea guilty some counts only,PARRAMATTA,CSA,M ,2,3,False,True,False,True,False,1,False,1,False,12,0,False,1,False,9000997,plea_guilty
+Plea guilty all counts,CAMPBELLTOWN,CUL,S ,1,1,False,True,False,False,True,3,False,2,True,0,0,False,1,False,9000122,plea_guilty
+Plea guilty some counts only,Dubbo,ROB,S ,1,1,False,True,False,False,False,1,False,1,False,7,1,True,1,False,9000337,plea_guilty
+Plea guilty all counts,SYDNEY,ZZZ,S ,1,1,False,True,False,False,False,3,False,1,False,11,0,False,1,True,9000021,plea_guilty
+plea guilty all counts,Wagga Wagga,HOM,S ,1,1,False,True,False,True,True,2,False,1,False,12,1,True,1,False,9000274,plea_guilty
